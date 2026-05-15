@@ -1,0 +1,1819 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto Escola Modello â€” Realize o Sonho da Sua CNH | Sorocaba</title>
+  <meta name="description" content="Auto Escola Modello em Sorocaba SP. CNH categorias A, B, AB, D. Processo Ã¡gil em ~46 dias, preÃ§o justo, instrutores de alto nÃ­vel. CFC credenciado Detran-SP A.59. â˜Ž (15) 99653-4334">
+  <meta name="keywords" content="auto escola sorocaba, CNH sorocaba, habilitaÃ§Ã£o sorocaba, categoria A moto sorocaba, CFC modello, Ã©den sorocaba">
+  <meta property="og:title" content="Auto Escola Modello â€” Realize o Sonho da Sua CNH">
+  <meta property="og:description" content="CFC credenciado em Sorocaba. Processo Ã¡gil, preÃ§o justo, atendimento nota mil.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    /* â”€â”€â”€ RESET & TOKENS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+    :root {
+      --y: #FFD600;       /* brand yellow */
+      --yd: #E6C000;      /* yellow dark */
+      --r: #D32F2F;       /* brand red */
+      --rd: #B71C1C;      /* red dark */
+      --n: #1A237E;       /* navy */
+      --nd: #0D1654;      /* navy dark */
+      --blk: #111;
+      --wht: #fff;
+      --g1: #F7F7F7;
+      --g2: #E8E8E8;
+      --txt: #1A1A1A;
+      --txt2: #5A5A5A;
+      --wa: #25D366;
+      --sh: 0 4px 24px rgba(0,0,0,.12);
+      --sh2: 0 12px 48px rgba(0,0,0,.2);
+      --rad: 16px;
+      --rads: 8px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      color: var(--txt);
+      background: var(--wht);
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; display: block; }
+
+    /* â”€â”€â”€ UTILITY â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    .tag {
+      display: inline-block;
+      padding: 4px 14px;
+      border-radius: 30px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .tag-y  { background: var(--y);  color: var(--blk); }
+    .tag-r  { background: var(--r);  color: var(--wht); }
+    .tag-n  { background: var(--n);  color: var(--wht); }
+    .tag-dk { background: var(--blk);color: var(--y);   }
+
+    .sec-h {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(34px, 5vw, 58px);
+      line-height: 1;
+      margin-bottom: 14px;
+    }
+    .sec-h em { color: var(--r); font-style: normal; }
+    .sec-d {
+      font-size: 16px;
+      color: var(--txt2);
+      max-width: 560px;
+      line-height: 1.7;
+      font-weight: 600;
+      margin-bottom: 48px;
+    }
+
+    section { padding: 90px 6%; }
+    .inner  { max-width: 1140px; margin: 0 auto; }
+
+    /* â”€â”€â”€ SCROLL REVEAL â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    .rv {
+      opacity: 0;
+      transform: translateY(36px);
+      transition: opacity .7s cubic-bezier(.22,1,.36,1),
+                  transform .7s cubic-bezier(.22,1,.36,1);
+    }
+    .rv.in { opacity:1; transform:none; }
+    .rv-d1 { transition-delay:.1s; }
+    .rv-d2 { transition-delay:.2s; }
+    .rv-d3 { transition-delay:.3s; }
+    .rv-d4 { transition-delay:.4s; }
+    .rv-d5 { transition-delay:.5s; }
+
+    /* â”€â”€â”€ STRIPE DIVIDER â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    .stripe {
+      height: 10px;
+      background: repeating-linear-gradient(
+        90deg,
+        var(--blk) 0, var(--blk) 20px,
+        var(--y)   20px, var(--y)   40px
+      );
+    }
+
+    /* â”€â”€â”€ NAV â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    .nav {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 1000;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 6%;
+      background: rgba(17,17,17,.97);
+      backdrop-filter: blur(14px);
+      border-bottom: 3px solid var(--y);
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    .nav-logo img { width:42px; height:42px; object-fit:contain; }
+    .nav-logo-txt { line-height:1; }
+    .nav-logo-txt .l1 {
+      display:block; font-family:'Bebas Neue',sans-serif;
+      font-size:13px; color:var(--wht); letter-spacing:2px;
+    }
+    .nav-logo-txt .l2 {
+      display:block; font-family:'Bebas Neue',sans-serif;
+      font-size:22px; color:var(--r); letter-spacing:3px;
+    }
+
+    .nav-links {
+      display:flex; align-items:center; gap:22px; list-style:none;
+    }
+    .nav-links a {
+      color:var(--wht); text-decoration:none;
+      font-weight:700; font-size:12px;
+      letter-spacing:.5px; text-transform:uppercase;
+      transition:color .2s;
+    }
+    .nav-links a:hover { color:var(--y); }
+    .nav-cta {
+      background:var(--y) !important;
+      color:var(--blk) !important;
+      padding:8px 18px;
+      border-radius:30px;
+      font-weight:900 !important;
+      transition:all .2s !important;
+    }
+    .nav-cta:hover {
+      background:var(--r) !important;
+      color:var(--wht) !important;
+      transform:scale(1.04);
+    }
+
+    .hamburger {
+      display:none; flex-direction:column; gap:5px;
+      cursor:pointer; padding:5px; background:none; border:none;
+    }
+    .hamburger span {
+      display:block; width:24px; height:2px;
+      background:var(--wht); border-radius:2px;
+      transition:all .3s;
+    }
+    .hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(5px,5px); }
+    .hamburger.open span:nth-child(2) { opacity:0; }
+    .hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px,-5px); }
+
+    .mob-menu {
+      display:none; position:fixed; top:68px; inset:auto 0 0 0;
+      background:rgba(17,17,17,.98); backdrop-filter:blur(20px);
+      padding:20px 6% 28px; z-index:999;
+      border-top:1px solid #222;
+    }
+    .mob-menu.open { display:block; }
+    .mob-menu ul { list-style:none; display:flex; flex-direction:column; gap:4px; margin-bottom:16px; }
+    .mob-menu a {
+      display:block; padding:12px 16px;
+      color:var(--wht); text-decoration:none;
+      font-weight:700; border-radius:8px;
+      transition:background .2s;
+    }
+    .mob-menu a:hover { background:rgba(255,214,0,.1); color:var(--y); }
+
+    /* â”€â”€â”€ HERO â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    .hero {
+      min-height: 100vh;
+      padding-top: 68px;
+      background: var(--blk);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Diagonal yellow right panel */
+    .hero-right {
+      position: relative;
+      height: 100%;
+      min-height: calc(100vh - 68px);
+      background: var(--y);
+      clip-path: polygon(12% 0, 100% 0, 100% 100%, 0% 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-right::before {
+      content:'';
+      position:absolute; inset:0;
+      background: repeating-linear-gradient(
+        -45deg,
+        transparent 0,transparent 28px,
+        rgba(0,0,0,.035) 28px,rgba(0,0,0,.035) 56px
+      );
+      pointer-events:none;
+    }
+
+    .hero-left {
+      padding: 60px 8% 60px 6%;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-badge {
+      display:inline-flex; align-items:center; gap:8px;
+      background:var(--y); color:var(--blk);
+      padding:6px 16px; border-radius:30px;
+      font-size:11px; font-weight:900;
+      letter-spacing:1px; text-transform:uppercase;
+      margin-bottom:22px;
+    }
+
+    .hero-h {
+      font-family:'Bebas Neue',sans-serif;
+      font-size: clamp(54px, 7.5vw, 96px);
+      line-height:.93;
+      color:var(--wht);
+      margin-bottom:10px;
+    }
+    .hero-h .y { color:var(--y); }
+    .hero-h .re { color:var(--r); }
+
+    .hero-sub {
+      font-size:16px; color:rgba(255,255,255,.72);
+      font-weight:600; line-height:1.65;
+      max-width:440px; margin-bottom:36px;
+    }
+
+    .hero-btns { display:flex; gap:14px; flex-wrap:wrap; }
+
+    .btn-wa {
+      display:inline-flex; align-items:center; gap:10px;
+      background:var(--wa); color:var(--wht);
+      padding:16px 28px; border-radius:50px;
+      font-weight:900; font-size:15px;
+      text-decoration:none;
+      box-shadow:0 6px 32px rgba(37,211,102,.4);
+      transition:all .3s;
+    }
+    .btn-wa:hover { transform:translateY(-3px); box-shadow:0 12px 44px rgba(37,211,102,.55); }
+
+    .btn-ghost {
+      display:inline-flex; align-items:center; gap:10px;
+      border:2px solid rgba(255,255,255,.35); color:var(--wht);
+      padding:16px 28px; border-radius:50px;
+      font-weight:700; font-size:15px;
+      text-decoration:none;
+      transition:all .3s;
+    }
+    .btn-ghost:hover { border-color:var(--y); color:var(--y); transform:translateY(-3px); }
+
+    /* Steering wheel in hero right */
+    .hero-wheel-wrap {
+      display:flex; flex-direction:column;
+      align-items:center; gap:24px;
+      position:relative; z-index:2;
+    }
+
+    .hero-wheel {
+      width:220px; height:220px;
+      animation: spin 22s linear infinite;
+      filter: drop-shadow(0 24px 60px rgba(0,0,0,.25));
+    }
+    @keyframes spin { to { transform:rotate(360deg); } }
+
+    .hero-pills {
+      display:flex; gap:12px; flex-wrap:wrap;
+      justify-content:center;
+    }
+    .hero-pill {
+      background:rgba(0,0,0,.12);
+      backdrop-filter:blur(8px);
+      border-radius:12px;
+      padding:14px 18px;
+      text-align:center;
+      border:1px solid rgba(0,0,0,.1);
+    }
+    .pill-n {
+      font-family:'Bebas Neue',sans-serif;
+      font-size:38px; color:var(--blk); line-height:1;
+    }
+    .pill-l {
+      font-size:11px; font-weight:700;
+      color:rgba(0,0,0,.65);
+      text-transform:uppercase; letter-spacing:.5px;
+    }
+
+    /* Animated road at bottom */
+    .hero-road {
+      position:absolute; bottom:0; left:0; right:0;
+      height:72px; background:#1c1c1c; overflow:hidden;
+      pointer-events:none;
+    }
+    .hero-road::after {
+      content:'';
+      position:absolute; top:50%; left:-120%; right:-10%;
+      height:5px; margin-top:-2.5px;
+      background: repeating-linear-gradient(
+        90deg,
+        var(--y) 0,var(--y) 60px,
+        transparent 60px,transparent 100px
+      );
+      animation: road 1.4s linear infinite;
+    }
+    @keyframes road { to { transform:translateX(100px); } }
+
+    /* â”€â”€â”€ STATS BAR â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    .stats-bar {
+      background:var(--r);
+      padding:20px 6%;
+    }
+    .stats-inner {
+      max-width:1140px; margin:0 auto;
+      display:flex; align-items:center;
+      justify-content:space-around; gap:20px;
+      flex-wrap:wrap;
+    }
+    .stat-it {
+      display:flex; align-items:center;
+      gap:12px; color:var(--wht);
+    }
+    .stat-it i { font-size:22px; color:var(--y); }
+    .stat-v {
+      font-family:'Bebas Neue',sans-serif;
+      font-size:28px; line-height:1;
+    }
+    .stat-l { font-size:11px; font-weight:700; opacity:.8; text-transform:uppercase; letter-spacing:.5px; }
+    .stat-stars { display:flex; gap:3px; color:var(--y); font-size:12px; margin-top:1px; }
+
+    /* â”€â”€â”€ CATEGORIES â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    .categories { background:var(--blk); }
+    .categories .sec-h { color:var(--wht); }
+    .categories .sec-d { color:rgba(255,255,255,.6); }
+
+    .cats-grid {
+      display:grid;
+      grid-template-columns:repeat(5,1fr);
+      gap:16px;
+    }
+
+    .cat-card {
+      background:#1c1c1c;
+      border:2px solid #2a2a2a;
+      border-radius:var(--rad);
+      padding:30px 16px;
+      text-align:center;
+      transition:all .35s;
+      position:relative;
+      overflow:hidden;
+      cursor:default;
+    }
+    .cat-card::after {
+      content:'';
+      position:absolute; bottom:0; left:0; right:0;
+      height:4px; background:var(--y);
+      transform:scaleX(0);
+      transition:transform .35s;
+    }
+    .cat-card:hover {
+      border-color:var(--y);
+      transform:translateY(-10px);
+      box-shadow:0 20px 60px rgba(255,214,0,.15);
+    }
+    .cat-card:hover::after { transform:scaleX(1); }
+
+    .cat-emoji { font-size:36px; display:block; margin-bottom:12px; }
+    .cat-ltr {
+      font-family:'Bebas Neue',sans-serif;
+      font-size:54px; color:var(--y);
+      line-height:1; display:block; margin-bottom:6px;
+    }
+    .cat-nm { font-size:13px; font-weight:800; color:var(--wht); text-transform:uppercase; letter-spacing:1px; margin-bottom:4px; }
+    .cat-ds { font-size:12px; color:rgba(255,255,255,.45); font-weight:600; }
+
+    /* â”€â”€â”€ HOW IT WORKS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    .how { background:var(--g1); position:relative; overflow:hidden; }
+    .how::before {
+      content:'';
+      position:absolute; top:-80px; left:-80px;
+      width:300px; height:300px;
+      background:var(--y); border-radius:50%; opacity:.08;
+      pointer-events:none;
+    }
+
+    .steps {
+      display:grid;
+      grid-template-columns:repeat(5,1fr);
+      gap:0;
+      position:relative;
+    }
+    .steps::before {
+      content:'';
+      position:absolute; top:43px; left:calc(10% + 44px); right:calc(10% + 44px);
+      height:2px;
+      background: repeating-linear-gradient(
+        90deg,
+        var(--y) 0,var(--y) 18px,
+        transparent 18px,transparent 32px
+      );
+    }
+
+    .step { text-align:center; padding:20px 14px; }
+    .step-ico {
+      width:86px; height:86px;
+      border-radius:50%;
+      background:var(--wht);
+      border:3px solid var(--y);
+      display:flex; align-items:center; justify-content:center;
+      margin:0 auto 18px;
+      position:relative; z-index:1;
+      box-shadow:var(--sh);
+    }
+    .step-ico i { font-size:28px; color:var(--r); }
+    .step-badge {
+      position:absolute; top:-4px; right:-4px;
+      width:26px; height:26px;
+      background:var(--r); border-radius:50%;
+      display:flex; align-items:center; justify-content:center;
+      font-size:12px; font-weight:900; color:var(--wht);
+    }
+    .step-t { font-weight:800; font-size:14px; margin-bottom:6px; }
+    .step-d { font-size:12px; color:var(--txt2); line-height:1.5; font-weight:600; }
+
+    /* â”€â”€â”€ SERVICES â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    .services { background:var(--wht); }
+
+    .svcs-grid {
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:24px;
+    }
+
+    .svc {
+      border-radius:var(--rad);
+      overflow:hidden;
+      box-shadow:var(--sh);
+      transition:all .35s;
+    }
+    .svc:hover { transform:translateY(-8px); box-shadow:var(--sh2); }
+
+    .svc-head {
+      padding:28px 24px;
+      display:flex; align-items:center; gap:16px;
+    }
+    .svc:nth-child(1) .svc-head { background:var(--n); }
+    .svc:nth-child(2) .svc-head { background:var(--r); }
+    .svc:nth-child(3) .svc-head { background:#222; }
+
+    .svc-ico {
+      width:58px; height:58px;
+      background:rgba(255,255,255,.14);
+      border-radius:12px;
+      display:flex; align-items:center; justify-content:center;
+      font-size:24px; color:var(--y);
+      flex-shrink:0;
+    }
+    .svc-ht {
+      font-family:'Bebas Neue',sans-serif;
+      font-size:24px; color:var(--wht); line-height:1;
+    }
+    .svc-hs { font-size:11px; color:rgba(255,255,255,.7); font-weight:700; letter-spacing:.5px; }
+
+    .svc-body { padding:24px; background:var(--wht); }
+    .svc-desc { font-size:13px; color:var(--txt2); margin-bottom:18px; line-height:1.6; font-weight:600; }
+
+    .inc-t {
+      font-size:11px; font-weight:900; text-transform:uppercase;
+      letter-spacing:1px; color:var(--txt);
+      margin-bottom:8px; margin-top:14px;
+    }
+    .inc-row {
+      display:flex; align-items:center; gap:8px;
+      font-size:13px; color:var(--txt);
+      margin-bottom:5px; font-weight:600;
+    }
+    .inc-row i { font-size:12px; width:16px; }
+    .inc-row.yes i { color:#22c55e; }
+    .inc-row.no  i { color:#ef4444; }
+
+    .svc-btn {
+      display:block; margin-top:20px;
+      text-align:center; padding:13px;
+      background:var(--y); color:var(--blk);
+      font-weight:900; text-decoration:none;
+      border-radius:var(--rads);
+      font-size:13px; letter-spacing:.5px;
+      transition:all .2s;
+    }
+    .svc-btn:hover { background:var(--r); color:var(--wht); }
+
+    /* â”€â”€â”€ DIFFERENTIALS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    .diffs {
+      background:var(--y);
+      position:relative; overflow:hidden;
+    }
+    .diffs::after {
+      content:'MODELLO';
+      position:absolute; right:-30px; top:50%;
+      transform:translateY(-50%) rotate(90deg);
+      font-family:'Bebas Neue',sans-serif;
+      font-size:130px; color:rgba(0,0,0,.05);
+      white-space:nowrap; letter-spacing:12px;
+      pointer-events:none;
+    }
+    .diffs .sec-h { color:var(--blk); }
+    .diffs .sec-d { color:rgba(0,0,0,.6); }
+
+    .diff-grid {
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:20px;
+    }
+
+    .diff {
+      background:var(--wht);
+      border-radius:var(--rad);
+      padding:26px;
+      display:flex; gap:16px; align-items:flex-start;
+      box-shadow:0 4px 24px rgba(0,0,0,.1);
+      transition:all .3s;
+    }
+    .diff:hover { transform:translateY(-5px); box-shadow:0 14px 44px rgba(0,0,0,.15); }
+
+    .diff-ico {
+      width:50px; height:50px; flex-shrink:0;
+      border-radius:12px;
+      background:var(--blk);
+      display:flex; align-items:center; justify-content:center;
+      font-size:22px; color:var(--y);
+    }
+    .diff-t { font-size:15px; font-weight:900; margin-bottom:4px; }
+    .diff-d { font-size:13px; color:var(--txt2); line-height:1.5; font-weight:600; }
+
+    /* â”€â”€â”€ FLEET (NOSSA FROTA) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    .fleet { background: var(--n); }
+    .fleet .sec-h { color: var(--wht); }
+    .fleet .sec-d { color: rgba(255,255,255,.65); }
+
+    .fleet-accordion {
+      border: 1px solid rgba(255,255,255,.15);
+      border-radius: var(--rad);
+      overflow: hidden;
+      margin-top: 8px;
+    }
+    .fac-item { border-bottom: 1px solid rgba(255,255,255,.1); }
+    .fac-item:last-child { border-bottom: none; }
+
+    .fac-hd {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 22px 28px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      color: var(--wht);
+      text-align: left;
+      transition: background .2s;
+    }
+    .fac-hd:hover  { background: rgba(255,255,255,.06); }
+    .fac-hd[aria-expanded="true"] { background: rgba(255,214,0,.1); }
+
+    .fac-icon-box {
+      width: 50px; height: 50px;
+      border-radius: 14px;
+      background: var(--y);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--blk);
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+    .fac-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 28px;
+      flex: 1;
+    }
+    .fac-sub {
+      font-size: 13px;
+      color: rgba(255,255,255,.45);
+      margin-right: 8px;
+    }
+    .fac-chevron {
+      color: var(--y);
+      font-size: 14px;
+      transition: transform .35s cubic-bezier(.22,1,.36,1);
+    }
+    .fac-hd[aria-expanded="true"] .fac-chevron { transform: rotate(180deg); }
+
+    .fac-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .45s cubic-bezier(.22,1,.36,1);
+    }
+    .fac-body.fac-open { max-height: 700px; }
+
+    .fac-photo-wrap {
+      padding: 0 28px 20px;
+    }
+    .fac-photo-wrap img {
+      width: 100%;
+      max-height: 500px;
+      object-fit: contain;
+      border-radius: var(--rads);
+      display: block;
+      background: rgba(0,0,0,.15);
+    }
+    .fac-photo-duo {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      padding: 0 28px 20px;
+    }
+    .fac-photo-duo img {
+      width: 100%;
+      max-height: 400px;
+      object-fit: contain;
+      border-radius: var(--rads);
+      display: block;
+      background: rgba(0,0,0,.15);
+    }
+    .fac-info-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 0 28px 26px;
+      font-size: 13px;
+      color: rgba(255,255,255,.55);
+      font-weight: 600;
+    }
+    .fac-badge {
+      display: inline-block;
+      background: var(--y);
+      color: var(--blk);
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 20px;
+      flex-shrink: 0;
+    }
+
+    @media(max-width:600px){
+      .fac-hd { padding: 18px 18px; gap: 12px; }
+      .fac-sub { display: none; }
+      .fac-photo-wrap, .fac-info-row { padding-left: 14px; padding-right: 14px; }
+      .fac-photo-duo { padding-left: 14px; padding-right: 14px; grid-template-columns: 1fr; }
+      .fac-photo-duo img { height: 180px; }
+    }
+
+    /* â”€â”€â”€ TESTIMONIALS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    .testies { background:var(--blk); overflow:hidden; }
+    .testies .sec-h { color:var(--wht); }
+    .testies .sec-d { color:rgba(255,255,255,.6); }
+
+    .google-bar {
+      background:#1e1e1e;
+      border:2px solid var(--y);
+      border-radius:var(--rad);
+      padding:26px 30px;
+      display:flex; align-items:center; gap:28px;
+      margin-bottom:36px;
+    }
+    .g-num {
+      font-family:'Bebas Neue',sans-serif;
+      font-size:74px; color:var(--y); line-height:1;
+    }
+    .g-info { flex:1; }
+    .g-stars { display:flex; gap:5px; margin-bottom:4px; }
+    .g-stars i { font-size:20px; color:var(--y); }
+    .g-ct { font-size:14px; color:var(--wht); font-weight:800; }
+    .g-sub { font-size:12px; color:rgba(255,255,255,.4); font-weight:600; }
+
+    .g-btn {
+      display:inline-flex; align-items:center; gap:8px;
+      background:var(--wht); color:var(--txt);
+      padding:10px 20px; border-radius:30px;
+      font-weight:900; font-size:13px;
+      text-decoration:none;
+      transition:transform .2s;
+    }
+    .g-btn:hover { transform:scale(1.05); }
+
+    .testi-grid {
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:20px;
+    }
+
+    .testi {
+      background:#1c1c1c;
+      border:1px solid #2a2a2a;
+      border-radius:var(--rad);
+      padding:28px;
+      position:relative;
+      transition:all .3s;
+    }
+    .testi:hover { border-color:var(--y); transform:translateY(-4px); }
+
+    .testi-gbadge {
+      position:absolute; top:16px; right:16px;
+      font-size:11px; color:rgba(255,255,255,.35);
+      font-weight:700;
+      display:flex; align-items:center; gap:4px;
+    }
+    .testi-gbadge i { color:#4285F4; font-size:13px; }
+
+    .testi-stars { display:flex; gap:3px; margin-bottom:14px; }
+    .testi-stars i { font-size:13px; color:var(--y); }
+
+    .testi-q {
+      font-size:48px; font-family:'Bebas Neue',sans-serif;
+      color:var(--y); line-height:.5; vertical-align:-10px;
+      margin-right:2px;
+    }
+    .testi-txt {
+      font-size:14px; color:rgba(255,255,255,.8);
+      line-height:1.7; font-style:italic;
+      font-weight:600; margin-bottom:20px;
+    }
+    .testi-author { display:flex; align-items:center; gap:12px; }
+    .testi-av {
+      width:40px; height:40px; border-radius:50%;
+      background:var(--y); color:var(--blk);
+      display:flex; align-items:center; justify-content:center;
+      font-family:'Bebas Neue',sans-serif; font-size:18px;
+      flex-shrink:0;
+    }
+    .testi-nm { font-size:14px; font-weight:900; color:var(--wht); }
+    .testi-inf { font-size:11px; color:rgba(255,255,255,.45); font-weight:600; }
+
+    /* â”€â”€â”€ RESOURCES â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    .resources { background:var(--g1); }
+
+    .res-grid {
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:14px;
+    }
+
+    .res-card {
+      background:var(--wht);
+      border-radius:var(--rads);
+      padding:20px;
+      display:flex; align-items:center; gap:16px;
+      text-decoration:none;
+      box-shadow:var(--sh);
+      border:2px solid transparent;
+      transition:all .3s;
+    }
+    .res-card:hover { border-color:var(--y); transform:translateX(6px); }
+
+    .res-ico {
+      width:50px; height:50px; flex-shrink:0;
+      border-radius:10px;
+      display:flex; align-items:center; justify-content:center;
+      font-size:22px;
+    }
+    .res-ico.gn { background:#dcfce7; color:#16a34a; }
+    .res-ico.bl { background:#dbeafe; color:#2563eb; }
+    .res-ico.or { background:#ffedd5; color:#ea580c; }
+    .res-ico.re { background:#fee2e2; color:#dc2626; }
+
+    .res-nm { font-size:14px; font-weight:900; color:var(--txt); margin-bottom:2px; }
+    .res-ds { font-size:12px; color:var(--txt2); font-weight:600; }
+    .res-arr { margin-left:auto; color:var(--txt2); font-size:13px; flex-shrink:0; }
+
+    /* â”€â”€â”€ LOCATION â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    .location { background:var(--wht); }
+
+    .loc-grid {
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px; align-items:start;
+    }
+
+    .map-wrap {
+      border-radius:var(--rad);
+      overflow:hidden;
+      box-shadow:var(--sh2);
+      height:420px;
+    }
+    .map-wrap iframe { width:100%; height:100%; border:0; }
+
+    .loc-info { display:flex; flex-direction:column; gap:14px; }
+
+    .c-item {
+      display:flex; align-items:flex-start; gap:14px;
+      padding:18px;
+      background:var(--g1);
+      border-radius:var(--rads);
+      transition:all .2s;
+    }
+    .c-item:hover { background:var(--y); transform:translateX(4px); }
+    .c-ico {
+      width:44px; height:44px; flex-shrink:0;
+      background:var(--blk);
+      border-radius:10px;
+      display:flex; align-items:center; justify-content:center;
+      font-size:18px; color:var(--y);
+    }
+    .c-lbl {
+      font-size:10px; font-weight:900; text-transform:uppercase;
+      letter-spacing:1px; color:var(--txt2); margin-bottom:2px;
+    }
+    .c-val { font-size:15px; font-weight:800; color:var(--txt); }
+    .c-val a { color:inherit; text-decoration:none; }
+
+    .hrs-card {
+      background:var(--blk);
+      border-radius:var(--rads);
+      padding:20px;
+    }
+    .hrs-t {
+      font-size:12px; font-weight:900;
+      text-transform:uppercase; letter-spacing:.5px;
+      color:var(--y); margin-bottom:12px;
+    }
+    .hrs-row {
+      display:flex; justify-content:space-between;
+      font-size:13px; font-weight:600;
+      padding:7px 0;
+      border-bottom:1px solid rgba(255,255,255,.06);
+    }
+    .hrs-row:last-child { border:none; }
+    .hrs-row .dy { color:rgba(255,255,255,.6); }
+    .hrs-row .tm { color:var(--wht); font-weight:800; }
+    .hrs-row .cl { color:#ef4444; font-weight:800; }
+
+    /* â”€â”€â”€ FOOTER â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    .footer {
+      background:var(--blk);
+      border-top:4px solid var(--y);
+      padding:52px 6% 24px;
+    }
+    .footer-inner { max-width:1140px; margin:0 auto; }
+
+    .footer-top {
+      display:grid;
+      grid-template-columns:2fr 1fr 1fr;
+      gap:40px;
+      padding-bottom:40px;
+      border-bottom:1px solid #222;
+      margin-bottom:24px;
+    }
+
+    .fb-logo {
+      display:flex; align-items:center; gap:10px;
+      text-decoration:none; margin-bottom:16px;
+    }
+    .fb-logo img { width:40px; height:40px; object-fit:contain; }
+    .fb-logo-txt { line-height:1; }
+    .fb-logo-txt .fl1 { display:block; font-family:'Bebas Neue',sans-serif; font-size:13px; color:var(--wht); letter-spacing:2px; }
+    .fb-logo-txt .fl2 { display:block; font-family:'Bebas Neue',sans-serif; font-size:22px; color:var(--r); letter-spacing:3px; }
+
+    .fb-desc {
+      font-size:13px; color:rgba(255,255,255,.45);
+      line-height:1.6; margin-bottom:20px; font-weight:600;
+    }
+
+    .socials { display:flex; gap:10px; }
+    .soc-a {
+      width:38px; height:38px; border-radius:50%;
+      display:flex; align-items:center; justify-content:center;
+      font-size:16px; text-decoration:none;
+      transition:transform .2s;
+    }
+    .soc-a:hover { transform:scale(1.12); }
+    .soc-ig { background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); color:var(--wht); }
+    .soc-fb { background:#1877F2; color:var(--wht); }
+    .soc-wa { background:var(--wa); color:var(--wht); }
+
+    .ft-col-t {
+      font-weight:900; font-size:13px;
+      color:var(--wht); text-transform:uppercase;
+      letter-spacing:1px; margin-bottom:16px;
+    }
+    .ft-links { list-style:none; display:flex; flex-direction:column; gap:8px; }
+    .ft-links a {
+      display:flex; align-items:center; gap:6px;
+      color:rgba(255,255,255,.5);
+      text-decoration:none; font-size:13px; font-weight:600;
+      transition:color .2s;
+    }
+    .ft-links a:hover { color:var(--y); }
+    .ft-links a i { font-size:9px; color:var(--y); }
+
+    .detran-pill {
+      display:inline-flex; align-items:center; gap:8px;
+      background:#1a1a1a; border:1px solid #2a2a2a;
+      padding:6px 14px; border-radius:20px;
+      font-size:11px; font-weight:700;
+      color:rgba(255,255,255,.45);
+      margin-top:18px;
+    }
+    .detran-pill i { color:var(--y); }
+
+    .footer-btm {
+      display:flex; align-items:center;
+      justify-content:space-between;
+      font-size:11px; font-weight:600;
+      color:rgba(255,255,255,.25);
+      flex-wrap:wrap; gap:10px;
+    }
+
+    /* â”€â”€â”€ FLOATING WA â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    .wa-float {
+      position:fixed; bottom:26px; right:26px; z-index:9999;
+      display:flex; align-items:center; gap:10px;
+      background:var(--wa); color:var(--wht);
+      padding:14px 22px; border-radius:50px;
+      text-decoration:none;
+      font-weight:900; font-size:14px;
+      box-shadow:0 8px 32px rgba(37,211,102,.45);
+      animation:wa-pulse 2.6s ease-in-out infinite;
+      transition:all .3s;
+    }
+    .wa-float:hover { transform:scale(1.05) translateY(-3px); }
+    .wa-float i { font-size:22px; }
+    @keyframes wa-pulse {
+      0%,100% { box-shadow:0 8px 32px rgba(37,211,102,.45); }
+      50%      { box-shadow:0 8px 52px rgba(37,211,102,.7), 0 0 0 14px rgba(37,211,102,.08); }
+    }
+
+    /* â”€â”€â”€ RESPONSIVE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    @media(max-width:1024px) {
+      .cats-grid { grid-template-columns:repeat(3,1fr); }
+      .steps { grid-template-columns:repeat(3,1fr); }
+      .steps::before { display:none; }
+      .diff-grid { grid-template-columns:repeat(2,1fr); }
+      .svcs-grid { grid-template-columns:1fr; }
+    }
+
+    @media(max-width:860px) {
+      .nav-links { display:none; }
+      .hamburger { display:flex; }
+
+      .hero {
+        grid-template-columns:1fr;
+        min-height:auto;
+      }
+      .hero-right {
+        clip-path:none;
+        min-height:320px;
+        order:-1;
+      }
+      .hero-left { padding:40px 6%; }
+
+      .loc-grid { grid-template-columns:1fr; }
+      .footer-top { grid-template-columns:1fr; }
+      .testi-grid { grid-template-columns:1fr; }
+    }
+
+    @media(max-width:600px) {
+      section { padding:64px 5%; }
+      .cats-grid { grid-template-columns:repeat(2,1fr); }
+      .steps { grid-template-columns:repeat(2,1fr); }
+      .diff-grid { grid-template-columns:1fr; }
+      .res-grid { grid-template-columns:1fr; }
+      .hero-btns { flex-direction:column; }
+      .hero-pills { flex-direction:row; }
+      .google-bar { flex-direction:column; text-align:center; }
+      .wa-float .wa-label { display:none; }
+      .wa-float { padding:14px; border-radius:50%; }
+      .footer-btm { flex-direction:column; text-align:center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- â•â•â• NAV â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<nav class="nav">
+  <a href="#" class="nav-logo" aria-label="Auto Escola Modello">
+    <img src="img/icone-de-volante.png" alt="" aria-hidden="true">
+    <div class="nav-logo-txt">
+      <span class="l1">AUTO ESCOLA</span>
+      <span class="l2">MODELLO</span>
+    </div>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#categorias">Categorias</a></li>
+    <li><a href="#como-funciona">Como Funciona</a></li>
+    <li><a href="#servicos">ServiÃ§os</a></li>
+    <li><a href="#frota">Frota</a></li>
+    <li><a href="#depoimentos">AvaliaÃ§Ãµes</a></li>
+    <li><a href="#localizacao">LocalizaÃ§Ã£o</a></li>
+    <li><a href="https://wa.me/5515996534334?text=OlÃ¡!+Quero+um+orÃ§amento+para+a+CNH." target="_blank" rel="noopener" class="nav-cta">
+      <i class="fab fa-whatsapp"></i> OrÃ§amento
+    </a></li>
+  </ul>
+
+  <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mob-menu" id="mobMenu" role="navigation" aria-label="Menu mobile">
+  <ul>
+    <li><a href="#categorias"  class="ml">Categorias</a></li>
+    <li><a href="#como-funciona" class="ml">Como Funciona</a></li>
+    <li><a href="#servicos"    class="ml">ServiÃ§os</a></li>
+    <li><a href="#frota"       class="ml">Frota</a></li>
+    <li><a href="#depoimentos" class="ml">AvaliaÃ§Ãµes</a></li>
+    <li><a href="#localizacao" class="ml">LocalizaÃ§Ã£o</a></li>
+  </ul>
+  <a href="https://wa.me/5515996534334?text=OlÃ¡!+Quero+um+orÃ§amento+para+a+CNH." target="_blank" rel="noopener" class="btn-wa" style="justify-content:center">
+    <i class="fab fa-whatsapp"></i> Fale pelo WhatsApp
+  </a>
+</div>
+
+<!-- â•â•â• HERO â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="hero" id="inicio" aria-label="PÃ¡gina inicial">
+
+  <!-- Left â€” dark panel -->
+  <div class="hero-left">
+    <div class="hero-badge rv">
+      <i class="fas fa-shield-halved"></i>
+      CFC Credenciado Detran-SP Â· A.59
+    </div>
+
+    <h1 class="hero-h rv rv-d1">
+      <span class="y">REALIZE</span>
+      <span style="color:#fff">O SONHO</span>
+      <span style="color:#fff">DA SUA</span>
+      <span class="re">CNH</span>
+    </h1>
+
+    <p class="hero-sub rv rv-d2">
+      Processo Ã¡gil, preÃ§o que cabe no bolso e instrutores de alto nÃ­vel.
+      Habilitamos vocÃª com atenÃ§Ã£o total â€” em Sorocaba, Ã‰den.
+    </p>
+
+    <div class="hero-btns rv rv-d3">
+      <a href="https://wa.me/5515996534334?text=OlÃ¡!+Quero+um+orÃ§amento+para+a+CNH." target="_blank" rel="noopener" class="btn-wa">
+        <i class="fab fa-whatsapp"></i> OrÃ§amento GrÃ¡tis
+      </a>
+      <a href="#categorias" class="btn-ghost">
+        <i class="fas fa-chevron-down"></i> Ver Categorias
+      </a>
+    </div>
+  </div>
+
+  <!-- Right â€” yellow diagonal panel -->
+  <div class="hero-right">
+    <div class="hero-wheel-wrap rv rv-d2">
+      <!-- Steering wheel icon -->
+      <img class="hero-wheel" src="img/icone-de-volante.png" alt="Volante â€” Auto Escola Modello" width="220" height="220">
+
+      <div class="hero-pills">
+        <div class="hero-pill">
+          <div class="pill-n">4.5â˜…</div>
+          <div class="pill-l">77 AvaliaÃ§Ãµes</div>
+        </div>
+        <div class="hero-pill">
+          <div class="pill-n">~46</div>
+          <div class="pill-l">Dias p/ CNH</div>
+        </div>
+        <div class="hero-pill">
+          <div class="pill-n">A.59</div>
+          <div class="pill-l">Detran-SP</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Animated road strip at bottom -->
+  <div class="hero-road" aria-hidden="true"></div>
+</section>
+
+<div class="stripe" aria-hidden="true"></div>
+
+<!-- â•â•â• STATS BAR â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<div class="stats-bar" aria-label="Destaques">
+  <div class="stats-inner">
+    <div class="stat-it rv">
+      <i class="fas fa-star" aria-hidden="true"></i>
+      <div>
+        <div class="stat-v">4.5</div>
+        <div class="stat-stars" aria-label="4 e meio estrelas">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star-half-stroke"></i>
+        </div>
+        <div class="stat-l">77 AvaliaÃ§Ãµes Google</div>
+      </div>
+    </div>
+    <div class="stat-it rv rv-d1">
+      <i class="fas fa-bolt" aria-hidden="true"></i>
+      <div>
+        <div class="stat-v">~46 dias</div>
+        <div class="stat-l">Processo Ãgil</div>
+      </div>
+    </div>
+    <div class="stat-it rv rv-d2">
+      <i class="fas fa-id-card" aria-hidden="true"></i>
+      <div>
+        <div class="stat-v">5 Categorias</div>
+        <div class="stat-l">A Â· B Â· AB Â· AD Â· D</div>
+      </div>
+    </div>
+    <div class="stat-it rv rv-d3">
+      <i class="fas fa-shield-halved" aria-hidden="true"></i>
+      <div>
+        <div class="stat-v">CFC A.59</div>
+        <div class="stat-l">Credenciado Detran-SP</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- â•â•â• CATEGORIES â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="categories" id="categorias" aria-labelledby="cats-heading">
+  <div class="inner">
+    <div class="rv">
+      <span class="tag tag-y">HabilitaÃ§Ã£o</span>
+      <h2 class="sec-h" id="cats-heading">ESCOLHA SUA <em>CATEGORIA</em></h2>
+      <p class="sec-d">Oferecemos todas as principais categorias de CNH â€” de moto atÃ© Ã´nibus, a Modello tem a certa para vocÃª.</p>
+    </div>
+
+    <div class="cats-grid">
+      <div class="cat-card rv">
+        <span class="cat-emoji" aria-hidden="true">ðŸï¸</span>
+        <span class="cat-ltr">A</span>
+        <div class="cat-nm">Moto</div>
+        <div class="cat-ds">Motocicletas e similares</div>
+      </div>
+      <div class="cat-card rv rv-d1">
+        <span class="cat-emoji" aria-hidden="true">ðŸš—</span>
+        <span class="cat-ltr">B</span>
+        <div class="cat-nm">Carro</div>
+        <div class="cat-ds">AutomÃ³veis e caminhonetes</div>
+      </div>
+      <div class="cat-card rv rv-d2">
+        <span class="cat-emoji" aria-hidden="true">ðŸš—ðŸï¸</span>
+        <span class="cat-ltr">AB</span>
+        <div class="cat-nm">Carro + Moto</div>
+        <div class="cat-ds">Combo: as duas de uma vez</div>
+      </div>
+      <div class="cat-card rv rv-d3">
+        <span class="cat-emoji" aria-hidden="true">ðŸï¸ðŸšŒ</span>
+        <span class="cat-ltr">AD</span>
+        <div class="cat-nm">Moto + Ã”nibus</div>
+        <div class="cat-ds">HabilitaÃ§Ã£o ampliada</div>
+      </div>
+      <div class="cat-card rv rv-d4">
+        <span class="cat-emoji" aria-hidden="true">ðŸšŒ</span>
+        <span class="cat-ltr">D</span>
+        <div class="cat-nm">Ã”nibus</div>
+        <div class="cat-ds">Transporte de passageiros</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â• HOW IT WORKS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="how" id="como-funciona" aria-labelledby="how-heading">
+  <div class="inner">
+    <div class="rv">
+      <span class="tag tag-r">Processo</span>
+      <h2 class="sec-h" id="how-heading">COMO <em>FUNCIONA</em></h2>
+      <p class="sec-d">Da consulta Ã  CNH na mÃ£o â€” rÃ¡pido, simples e sem burocracia desnecessÃ¡ria.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step rv">
+        <div class="step-ico">
+          <i class="fas fa-comments" aria-hidden="true"></i>
+          <span class="step-badge">1</span>
+        </div>
+        <div class="step-t">Consulta GrÃ¡tis</div>
+        <div class="step-d">Fale com a gente pelo WhatsApp. Tire dÃºvidas sem compromisso.</div>
+      </div>
+      <div class="step rv rv-d1">
+        <div class="step-ico">
+          <i class="fas fa-file-signature" aria-hidden="true"></i>
+          <span class="step-badge">2</span>
+        </div>
+        <div class="step-t">MatrÃ­cula</div>
+        <div class="step-d">DocumentaÃ§Ã£o simples. Ã€ vista ou em atÃ© 8x na maquininha.</div>
+      </div>
+      <div class="step rv rv-d2">
+        <div class="step-ico">
+          <i class="fas fa-book-open" aria-hidden="true"></i>
+          <span class="step-badge">3</span>
+        </div>
+        <div class="step-t">Aulas TeÃ³ricas</div>
+        <div class="step-d">ConteÃºdo completo com instrutores experientes e didÃ¡ticos.</div>
+      </div>
+      <div class="step rv rv-d3">
+        <div class="step-ico">
+          <i class="fas fa-car" aria-hidden="true"></i>
+          <span class="step-badge">4</span>
+        </div>
+        <div class="step-t">Aulas PrÃ¡ticas</div>
+        <div class="step-d">2 aulas com veÃ­culos da frota e instrutores super pacientes.</div>
+      </div>
+      <div class="step rv rv-d4">
+        <div class="step-ico">
+          <i class="fas fa-id-card" aria-hidden="true"></i>
+          <span class="step-badge">5</span>
+        </div>
+        <div class="step-t">CNH na MÃ£o!</div>
+        <div class="step-d">Aprovado! Cuidamos da emissÃ£o da sua habilitaÃ§Ã£o.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â• SERVICES â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="services" id="servicos" aria-labelledby="svcs-heading">
+  <div class="inner">
+    <div class="rv">
+      <span class="tag tag-n">ServiÃ§os</span>
+      <h2 class="sec-h" id="svcs-heading">O QUE <em>OFERECEMOS</em></h2>
+      <p class="sec-d">Da primeira habilitaÃ§Ã£o atÃ© recuperaÃ§Ã£o de CNH cassada â€” a Modello resolve.</p>
+    </div>
+
+    <div class="svcs-grid">
+
+      <!-- 1Âª HabilitaÃ§Ã£o -->
+      <div class="svc rv">
+        <div class="svc-head">
+          <div class="svc-ico"><i class="fas fa-star" aria-hidden="true"></i></div>
+          <div>
+            <div class="svc-ht">1Âª HabilitaÃ§Ã£o</div>
+            <div class="svc-hs">Para quem nunca teve CNH</div>
+          </div>
+        </div>
+        <div class="svc-body">
+          <p class="svc-desc">Tem 18 anos ou mais e quer tirar a CNH pela primeira vez? Cuidamos de todo o processo, do inÃ­cio ao fim.</p>
+          <div class="inc-t">âœ… Incluso no pacote</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> 1 Exame TeÃ³rico</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> 2 Aulas PrÃ¡ticas</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> 1 Exame PrÃ¡tico</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> EmissÃ£o da CNH</div>
+          <div class="inc-t">âŒ NÃ£o incluso</div>
+          <div class="inc-row no"><i class="fas fa-times-circle"></i> Exame MÃ©dico</div>
+          <div class="inc-row no"><i class="fas fa-times-circle"></i> Exame PsicotÃ©cnico</div>
+          <div class="inc-row no"><i class="fas fa-times-circle"></i> Exame ToxicolÃ³gico</div>
+          <a href="https://wa.me/5515996534334?text=OlÃ¡!+Tenho+interesse+na+1Âª+HabilitaÃ§Ã£o." target="_blank" rel="noopener" class="svc-btn">
+            <i class="fab fa-whatsapp"></i> Quero minha CNH!
+          </a>
+        </div>
+      </div>
+
+      <!-- AdiÃ§Ã£o de Categoria -->
+      <div class="svc rv rv-d1">
+        <div class="svc-head">
+          <div class="svc-ico"><i class="fas fa-plus-circle" aria-hidden="true"></i></div>
+          <div>
+            <div class="svc-ht">AdiÃ§Ã£o de Categoria</div>
+            <div class="svc-hs">Amplie sua habilitaÃ§Ã£o</div>
+          </div>
+        </div>
+        <div class="svc-body">
+          <p class="svc-desc">JÃ¡ tem CNH e quer adicionar moto, Ã´nibus ou outra categoria? A Modello cuida de toda a burocracia.</p>
+          <div class="inc-t">Categorias disponÃ­veis</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> A â€” Moto</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> B â€” Carro</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> AB â€” Moto + Carro</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> AD â€” Moto + Ã”nibus</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> D â€” Ã”nibus</div>
+          <div class="inc-t">Pagamento</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> Ã€ vista ou atÃ© 8x na maquininha</div>
+          <a href="https://wa.me/5515996534334?text=OlÃ¡!+Quero+adicionar+uma+categoria+Ã +minha+CNH." target="_blank" rel="noopener" class="svc-btn">
+            <i class="fab fa-whatsapp"></i> Ampliar minha CNH
+          </a>
+        </div>
+      </div>
+
+      <!-- Processo de CassaÃ§Ã£o -->
+      <div class="svc rv rv-d2">
+        <div class="svc-head">
+          <div class="svc-ico"><i class="fas fa-rotate-left" aria-hidden="true"></i></div>
+          <div>
+            <div class="svc-ht">Proc. de CassaÃ§Ã£o</div>
+            <div class="svc-hs">Recupere sua habilitaÃ§Ã£o</div>
+          </div>
+        </div>
+        <div class="svc-body">
+          <p class="svc-desc">Teve a CNH cassada? A Modello conduz todo o processo de recuperaÃ§Ã£o â€” categorias A, B, D, AB e AD.</p>
+          <div class="inc-t">âœ… Incluso no pacote</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> 1 Exame TeÃ³rico</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> 2 Aulas PrÃ¡ticas</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> 1 Exame PrÃ¡tico</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> EmissÃ£o da CNH</div>
+          <div class="inc-t">âŒ NÃ£o incluso</div>
+          <div class="inc-row no"><i class="fas fa-times-circle"></i> Exame MÃ©dico</div>
+          <div class="inc-row no"><i class="fas fa-times-circle"></i> Exame PsicotÃ©cnico</div>
+          <div class="inc-row no"><i class="fas fa-times-circle"></i> Exame ToxicolÃ³gico</div>
+          <a href="https://wa.me/5515996534334?text=OlÃ¡!+Preciso+do+processo+de+cassaÃ§Ã£o+de+CNH." target="_blank" rel="noopener" class="svc-btn">
+            <i class="fab fa-whatsapp"></i> Recuperar minha CNH
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="stripe" aria-hidden="true"></div>
+
+<!-- â•â•â• DIFFERENTIALS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="diffs" id="diferenciais" aria-labelledby="diffs-heading">
+  <div class="inner">
+    <div class="rv">
+      <span class="tag tag-dk">Por que a Modello?</span>
+      <h2 class="sec-h" id="diffs-heading">NOSSOS <em>DIFERENCIAIS</em></h2>
+      <p class="sec-d">O que faz nossos alunos recomendarem a Modello para amigos e familiares.</p>
+    </div>
+
+    <div class="diff-grid">
+      <div class="diff rv">
+        <div class="diff-ico"><i class="fas fa-bolt" aria-hidden="true"></i></div>
+        <div>
+          <div class="diff-t">Processo Ãgil</div>
+          <div class="diff-d">Muitos alunos concluem em ~46 dias. RÃ¡pido, sem enrolaÃ§Ã£o e com toda a qualidade.</div>
+        </div>
+      </div>
+      <div class="diff rv rv-d1">
+        <div class="diff-ico"><i class="fas fa-clock" aria-hidden="true"></i></div>
+        <div>
+          <div class="diff-t">HorÃ¡rios FlexÃ­veis</div>
+          <div class="diff-d">Aulas marcadas conforme a sua agenda. VocÃª nÃ£o para de trabalhar para tirar a CNH.</div>
+        </div>
+      </div>
+      <div class="diff rv rv-d2">
+        <div class="diff-ico"><i class="fas fa-heart" aria-hidden="true"></i></div>
+        <div>
+          <div class="diff-t">Atendimento Nota 10</div>
+          <div class="diff-d">Da recepÃ§Ã£o aos instrutores â€” todo mundo acolhedor, prestativo e com muita paciÃªncia.</div>
+        </div>
+      </div>
+      <div class="diff rv rv-d3">
+        <div class="diff-ico"><i class="fas fa-wallet" aria-hidden="true"></i></div>
+        <div>
+          <div class="diff-t">PreÃ§o Justo</div>
+          <div class="diff-d">Valor que cabe no bolso. Ã€ vista ou parcelado em atÃ© 8x com juros na maquininha.</div>
+        </div>
+      </div>
+      <div class="diff rv rv-d4">
+        <div class="diff-ico"><i class="fas fa-user-tie" aria-hidden="true"></i></div>
+        <div>
+          <div class="diff-t">Instrutores de Elite</div>
+          <div class="diff-d">Batista, Milton, Davi â€” reconhecidos nas avaliaÃ§Ãµes pelo profissionalismo e didÃ¡tica impecÃ¡vel.</div>
+        </div>
+      </div>
+      <div class="diff rv rv-d5">
+        <div class="diff-ico" style="font-size:26px; color:inherit; background:var(--blk)">ðŸ³ï¸â€ðŸŒˆ</div>
+        <div>
+          <div class="diff-t">EspaÃ§o Inclusivo</div>
+          <div class="diff-d">Empresa LGBTQ+ friendly, de empreendedoras. Aqui todo mundo Ã© bem-vindo e tratado com respeito.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â• FLEET â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="fleet" id="frota" aria-labelledby="fleet-heading">
+  <div class="inner">
+    <div class="rv">
+      <span class="tag tag-y">Nossa Frota</span>
+      <h2 class="sec-h" id="fleet-heading">VEÃCULOS <em>MODERNOS</em> E BEM CONSERVADOS</h2>
+      <p class="sec-d">Treine com conforto e seguranÃ§a. Nossa frota Ã© mantida em excelente estado para que vocÃª aprenda com qualidade.</p>
+    </div>
+
+    <div class="fleet-accordion rv rv-d1">
+
+      <!-- CARROS -->
+      <div class="fac-item">
+        <button class="fac-hd" aria-expanded="false" aria-controls="fac-carros">
+          <span class="fac-icon-box"><i class="fas fa-car" aria-hidden="true"></i></span>
+          <span class="fac-title">Carros</span>
+          <span class="fac-sub">Renault Logan Â· Sandero Â· Fiat Kwid</span>
+          <span class="fac-chevron"><i class="fas fa-chevron-down" aria-hidden="true"></i></span>
+        </button>
+        <div class="fac-body" id="fac-carros" role="region">
+          <div class="fac-photo-wrap">
+            <img src="img/carros.jpg" alt="Frota de carros da Auto Escola Modello â€” Renault Logan, Sandero e Fiat Kwid" loading="lazy">
+          </div>
+          <div class="fac-info-row">
+            <span class="fac-badge">Categoria B</span>
+            Renault Logan Â· Renault Sandero Â· Fiat Kwid â€” veÃ­culos modernos com identidade visual da escola
+          </div>
+        </div>
+      </div>
+
+      <!-- MOTOS -->
+      <div class="fac-item">
+        <button class="fac-hd" aria-expanded="false" aria-controls="fac-motos">
+          <span class="fac-icon-box"><i class="fas fa-motorcycle" aria-hidden="true"></i></span>
+          <span class="fac-title">Motos</span>
+          <span class="fac-sub">Honda vermelha Â· preta Â· azul</span>
+          <span class="fac-chevron"><i class="fas fa-chevron-down" aria-hidden="true"></i></span>
+        </button>
+        <div class="fac-body" id="fac-motos" role="region">
+          <div class="fac-photo-wrap">
+            <img src="img/motos.jpg" alt="Frota de motos Honda da Auto Escola Modello â€” vermelha, preta e azul" loading="lazy">
+          </div>
+          <div class="fac-info-row">
+            <span class="fac-badge">Categoria A</span>
+            Honda vermelha Â· Honda preta Â· Honda azul â€” motos modernas para formaÃ§Ã£o segura
+          </div>
+        </div>
+      </div>
+
+      <!-- Ã”NIBUS -->
+      <div class="fac-item">
+        <button class="fac-hd" aria-expanded="false" aria-controls="fac-onibus">
+          <span class="fac-icon-box"><i class="fas fa-bus" aria-hidden="true"></i></span>
+          <span class="fac-title">Ã”nibus</span>
+          <span class="fac-sub">Mascarello Â· Placa DJE 4390</span>
+          <span class="fac-chevron"><i class="fas fa-chevron-down" aria-hidden="true"></i></span>
+        </button>
+        <div class="fac-body" id="fac-onibus" role="region">
+          <div class="fac-photo-duo">
+            <img src="img/onibus.png" alt="Ã”nibus Mascarello da Auto Escola Modello" loading="lazy">
+            <img src="img/onibus.jpeg" alt="Ã”nibus Mascarello DJE 4390 â€” Auto Escola Modello" loading="lazy">
+          </div>
+          <div class="fac-info-row">
+            <span class="fac-badge">Cat. D Â· AD</span>
+            Mascarello Â· Placa DJE 4390 â€” Ã´nibus completo para formaÃ§Ã£o de motoristas profissionais
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="stripe" aria-hidden="true"></div>
+
+<!-- â•â•â• TESTIMONIALS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="testies" id="depoimentos" aria-labelledby="testi-heading">
+  <div class="inner">
+    <div class="rv">
+      <span class="tag tag-y">AvaliaÃ§Ãµes</span>
+      <h2 class="sec-h" id="testi-heading" style="color:var(--wht)">O QUE NOSSOS <em>ALUNOS DIZEM</em></h2>
+      <p class="sec-d">AvaliaÃ§Ãµes reais de quem jÃ¡ passou pela Modello e fez o sonho da CNH acontecer.</p>
+    </div>
+
+    <div class="google-bar rv" role="img" aria-label="4.5 estrelas em 77 avaliaÃ§Ãµes no Google">
+      <div class="g-num" aria-hidden="true">4.5</div>
+      <div class="g-info">
+        <div class="g-stars" aria-hidden="true">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star-half-stroke"></i>
+        </div>
+        <div class="g-ct">77 avaliaÃ§Ãµes no Google</div>
+        <div class="g-sub">Auto Escola CFC Modello Â· Sorocaba, SP</div>
+      </div>
+      <a href="https://maps.google.com/?q=Auto+Escola+CFC+Modello+Sorocaba" target="_blank" rel="noopener" class="g-btn">
+        <i class="fab fa-google" style="color:#4285F4" aria-hidden="true"></i>
+        Ver no Google Maps
+      </a>
+    </div>
+
+    <div class="testi-grid">
+
+      <div class="testi rv">
+        <div class="testi-gbadge" aria-label="AvaliaÃ§Ã£o do Google"><i class="fab fa-google" aria-hidden="true"></i> Google</div>
+        <div class="testi-stars" aria-label="5 estrelas">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="testi-txt"><span class="testi-q" aria-hidden="true">"</span>Realizei a adiÃ§Ã£o da categoria A. Por ter flexibilidade de horÃ¡rio, finalizei tudo em 46 dias! As meninas do atendimento sÃ£o bem atenciosas e o custo-benefÃ­cio da escola Ã© excelente.</p>
+        <div class="testi-author">
+          <div class="testi-av" aria-hidden="true">M</div>
+          <div>
+            <div class="testi-nm">MarÃ­lia Cardoso</div>
+            <div class="testi-inf">AdiÃ§Ã£o Categoria A Â· 4 meses atrÃ¡s</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi rv rv-d1">
+        <div class="testi-gbadge" aria-label="AvaliaÃ§Ã£o do Google"><i class="fab fa-google" aria-hidden="true"></i> Google</div>
+        <div class="testi-stars" aria-label="5 estrelas">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="testi-txt"><span class="testi-q" aria-hidden="true">"</span>Minha experiÃªncia foi a melhor possÃ­vel do inÃ­cio ao fim! Aulas marcadas com agilidade. ParabÃ©ns ao instrutor Batista â€” excelente profissional â€” e Ã  Edna pelo atendimento impecÃ¡vel.</p>
+        <div class="testi-author">
+          <div class="testi-av" aria-hidden="true">L</div>
+          <div>
+            <div class="testi-nm">Leonardo Cristiano</div>
+            <div class="testi-inf">AdiÃ§Ã£o de Categoria Â· 6 meses atrÃ¡s</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi rv rv-d2">
+        <div class="testi-gbadge" aria-label="AvaliaÃ§Ã£o do Google"><i class="fab fa-google" aria-hidden="true"></i> Google</div>
+        <div class="testi-stars" aria-label="5 estrelas">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="testi-txt"><span class="testi-q" aria-hidden="true">"</span>Professor Davi e instrutor Milton â€” melhores professores que tive na vida! Sempre atenciosos, prestativos e, acima de tudo, muito pacientes e didÃ¡ticos.</p>
+        <div class="testi-author">
+          <div class="testi-av" aria-hidden="true">N</div>
+          <div>
+            <div class="testi-nm">Natasha Oliveira</div>
+            <div class="testi-inf">CNH Categoria A Â· 6 meses atrÃ¡s</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi rv rv-d3">
+        <div class="testi-gbadge" aria-label="AvaliaÃ§Ã£o do Google"><i class="fab fa-google" aria-hidden="true"></i> Google</div>
+        <div class="testi-stars" aria-label="5 estrelas">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="testi-txt"><span class="testi-q" aria-hidden="true">"</span>Ã“tima escola! Desde a moÃ§a que atende na recepÃ§Ã£o atÃ© o instrutor â€” top nota mil. Recomendo demais para quem estÃ¡ procurando autoescola de qualidade em Sorocaba.</p>
+        <div class="testi-author">
+          <div class="testi-av" aria-hidden="true">C</div>
+          <div>
+            <div class="testi-nm">Cliente Satisfeito</div>
+            <div class="testi-inf">CNH Categoria B Â· Google Maps</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â• RESOURCES â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="resources" id="recursos" aria-labelledby="res-heading">
+  <div class="inner">
+    <div class="rv">
+      <span class="tag tag-n">Ãrea do Aluno</span>
+      <h2 class="sec-h" id="res-heading">RECURSOS <em>ÃšTEIS</em></h2>
+      <p class="sec-d">Links e materiais para ajudar vocÃª durante o processo de habilitaÃ§Ã£o.</p>
+    </div>
+
+    <div class="res-grid">
+      <a href="https://play.google.com/store/search?q=carteira+digital+de+transito" target="_blank" rel="noopener" class="res-card rv">
+        <div class="res-ico gn" aria-hidden="true"><i class="fab fa-google-play"></i></div>
+        <div>
+          <div class="res-nm">Carteira Digital de TrÃ¢nsito</div>
+          <div class="res-ds">CNH e CRLV digitais Â· Google Play</div>
+        </div>
+        <i class="fas fa-arrow-right res-arr" aria-hidden="true"></i>
+      </a>
+
+      <a href="https://apps.apple.com/br/app/simulado-detran-sp/id952428754" target="_blank" rel="noopener" class="res-card rv rv-d1">
+        <div class="res-ico bl" aria-hidden="true"><i class="fab fa-apple"></i></div>
+        <div>
+          <div class="res-nm">Simulado Detran-SP</div>
+          <div class="res-ds">Teste seus conhecimentos Â· iOS</div>
+        </div>
+        <i class="fas fa-arrow-right res-arr" aria-hidden="true"></i>
+      </a>
+
+      <a href="https://play.google.com/store/search?q=simulado+detran+sp" target="_blank" rel="noopener" class="res-card rv rv-d2">
+        <div class="res-ico or" aria-hidden="true"><i class="fab fa-android"></i></div>
+        <div>
+          <div class="res-nm">Simulado Detran-SP</div>
+          <div class="res-ds">Teste seus conhecimentos Â· Android</div>
+        </div>
+        <i class="fas fa-arrow-right res-arr" aria-hidden="true"></i>
+      </a>
+
+      <a href="#" class="res-card rv rv-d3">
+        <div class="res-ico re" aria-hidden="true"><i class="fas fa-file-pdf"></i></div>
+        <div>
+          <div class="res-nm">Apostila CFC-a</div>
+          <div class="res-ds">Material de estudo oficial em PDF</div>
+        </div>
+        <i class="fas fa-arrow-right res-arr" aria-hidden="true"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- â•â•â• LOCATION â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="location" id="localizacao" aria-labelledby="loc-heading">
+  <div class="inner">
+    <div class="rv">
+      <span class="tag tag-y">Onde Estamos</span>
+      <h2 class="sec-h" id="loc-heading">FÃCIL DE <em>ENCONTRAR</em></h2>
+      <p class="sec-d">No bairro Ã‰den, em Sorocaba. Venha nos visitar ou fale pelo WhatsApp.</p>
+    </div>
+
+    <div class="loc-grid">
+      <div class="map-wrap rv">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3660.0765!2d-47.4893!3d-23.5188!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c5f9e3f5d96a55%3A0x0!2sAv.+Independ%C3%AAncia%2C+4818+-+%C3%89den%2C+Sorocaba+-+SP%2C+18103-000!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Mapa â€” Auto Escola Modello, Av. IndependÃªncia 4818, Ã‰den, Sorocaba">
+        </iframe>
+      </div>
+
+      <div class="loc-info">
+        <div class="c-item rv">
+          <div class="c-ico"><i class="fas fa-location-dot" aria-hidden="true"></i></div>
+          <div>
+            <div class="c-lbl">EndereÃ§o</div>
+            <div class="c-val">Av. IndependÃªncia, 4818<br>Ã‰den â€” Sorocaba, SP<br>CEP 18103-000</div>
+          </div>
+        </div>
+
+        <div class="c-item rv rv-d1">
+          <div class="c-ico"><i class="fab fa-whatsapp" aria-hidden="true"></i></div>
+          <div>
+            <div class="c-lbl">WhatsApp / Celular</div>
+            <div class="c-val"><a href="https://wa.me/5515996534334" target="_blank" rel="noopener">(15) 99653-4334</a></div>
+          </div>
+        </div>
+
+        <div class="c-item rv rv-d2">
+          <div class="c-ico"><i class="fas fa-phone" aria-hidden="true"></i></div>
+          <div>
+            <div class="c-lbl">Telefone Fixo</div>
+            <div class="c-val"><a href="tel:+551533589045">(15) 3358-9045</a></div>
+          </div>
+        </div>
+
+        <div class="c-item rv rv-d3">
+          <div class="c-ico"><i class="fab fa-instagram" aria-hidden="true"></i></div>
+          <div>
+            <div class="c-lbl">Instagram</div>
+            <div class="c-val"><a href="https://instagram.com/autoescola_modello" target="_blank" rel="noopener">@autoescola_modello</a></div>
+          </div>
+        </div>
+
+        <div class="hrs-card rv rv-d4" aria-label="HorÃ¡rio de funcionamento">
+          <div class="hrs-t"><i class="fas fa-clock" aria-hidden="true"></i> HorÃ¡rio de Funcionamento</div>
+          <div class="hrs-row"><span class="dy">Segunda a Sexta</span><span class="tm">08:00 â€“ 19:00</span></div>
+          <div class="hrs-row"><span class="dy">SÃ¡bado</span><span class="tm">08:00 â€“ 13:00</span></div>
+          <div class="hrs-row"><span class="dy">Domingo</span><span class="cl">Fechado</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stripe" aria-hidden="true"></div>
+
+<!-- â•â•â• FOOTER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+
+      <div>
+        <a href="#" class="fb-logo" aria-label="Auto Escola Modello â€” pÃ¡gina inicial">
+          <img src="img/icone-de-volante.png" alt="" aria-hidden="true">
+          <div class="fb-logo-txt">
+            <span class="fl1">AUTO ESCOLA</span>
+            <span class="fl2">MODELLO</span>
+          </div>
+        </a>
+        <p class="fb-desc">
+          CFC credenciado pelo Detran-SP (A.59). Formando condutores responsÃ¡veis
+          em Sorocaba. LGBTQ+ friendly Â· Empreendedoras.
+        </p>
+        <div class="socials">
+          <a href="https://instagram.com/autoescola_modello" target="_blank" rel="noopener" class="soc-a soc-ig" aria-label="Instagram">
+            <i class="fab fa-instagram" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.facebook.com/modello123" target="_blank" rel="noopener" class="soc-a soc-fb" aria-label="Facebook">
+            <i class="fab fa-facebook-f" aria-hidden="true"></i>
+          </a>
+          <a href="https://wa.me/5515996534334" target="_blank" rel="noopener" class="soc-a soc-wa" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <div class="ft-col-t">ServiÃ§os</div>
+        <ul class="ft-links">
+          <li><a href="#servicos"><i class="fas fa-chevron-right" aria-hidden="true"></i> 1Âª HabilitaÃ§Ã£o</a></li>
+          <li><a href="#servicos"><i class="fas fa-chevron-right" aria-hidden="true"></i> AdiÃ§Ã£o de Categoria</a></li>
+          <li><a href="#servicos"><i class="fas fa-chevron-right" aria-hidden="true"></i> Processo de CassaÃ§Ã£o</a></li>
+          <li><a href="#categorias"><i class="fas fa-chevron-right" aria-hidden="true"></i> Categoria A â€” Moto</a></li>
+          <li><a href="#categorias"><i class="fas fa-chevron-right" aria-hidden="true"></i> Categoria B â€” Carro</a></li>
+          <li><a href="#categorias"><i class="fas fa-chevron-right" aria-hidden="true"></i> Categoria D â€” Ã”nibus</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="ft-col-t">Contato</div>
+        <ul class="ft-links">
+          <li><a href="https://wa.me/5515996534334" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> (15) 99653-4334</a></li>
+          <li><a href="tel:+551533589045"><i class="fas fa-phone" aria-hidden="true"></i> (15) 3358-9045</a></li>
+          <li><a href="https://instagram.com/autoescola_modello" target="_blank" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i> @autoescola_modello</a></li>
+          <li><a href="#localizacao"><i class="fas fa-location-dot" aria-hidden="true"></i> Av. IndependÃªncia, 4818</a></li>
+          <li><a href="#localizacao"><i class="fas fa-map-pin" aria-hidden="true"></i> Ã‰den â€” Sorocaba, SP</a></li>
+        </ul>
+        <div class="detran-pill">
+          <i class="fas fa-shield-halved" aria-hidden="true"></i>
+          CFC Detran-SP A.59
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-btm">
+      <span>Â© 2025 Auto Escola Modello Â· CFC A.59 Â· Sorocaba, SP</span>
+      <span>ðŸ³ï¸â€ðŸŒˆ LGBTQ+ Friendly Â· Empreendedoras</span>
+    </div>
+  </div>
+</footer>
+
+<!-- â•â•â• FLOATING WA BUTTON â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<a href="https://wa.me/5515996534334?text=OlÃ¡!+Quero+um+orÃ§amento+para+a+CNH."
+   target="_blank"
+   rel="noopener"
+   class="wa-float"
+   aria-label="Falar pelo WhatsApp â€” (15) 99653-4334">
+  <i class="fab fa-whatsapp" aria-hidden="true"></i>
+  <span class="wa-label">Fale pelo WhatsApp</span>
+</a>
+
+<!-- â•â•â• SCRIPTS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<script>
+  // â”€â”€ Mobile menu â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+  const btn  = document.getElementById('hamburger');
+  const menu = document.getElementById('mobMenu');
+  btn.addEventListener('click', () => {
+    const open = menu.classList.toggle('open');
+    btn.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open);
+  });
+  document.querySelectorAll('.ml').forEach(a =>
+    a.addEventListener('click', () => {
+      menu.classList.remove('open');
+      btn.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    })
+  );
+
+  // â”€â”€ Scroll reveal â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.rv').forEach(el => obs.observe(el));
+
+  // Fire hero reveals immediately (above the fold)
+  setTimeout(() => {
+    document.querySelectorAll('.hero .rv, .hero-right .rv').forEach(el => el.classList.add('in'));
+  }, 80);
+
+  // â”€â”€ Fleet accordion â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+  document.querySelectorAll('.fac-hd').forEach(hd => {
+    hd.addEventListener('click', () => {
+      const isOpen = hd.getAttribute('aria-expanded') === 'true';
+      const body   = hd.nextElementSibling;
+      // Close all
+      document.querySelectorAll('.fac-hd').forEach(h => {
+        h.setAttribute('aria-expanded', 'false');
+        h.nextElementSibling.classList.remove('fac-open');
+      });
+      // Toggle this one
+      if (!isOpen) {
+        hd.setAttribute('aria-expanded', 'true');
+        body.classList.add('fac-open');
+      }
+    });
+  });
+
+  // â”€â”€ Smooth scroll â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const id = a.getAttribute('href');
+      if (id === '#') return;
+      const el = document.querySelector(id);
+      if (!el) return;
+      e.preventDefault();
+      window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - 72, behavior: 'smooth' });
+    });
+  });
+</script>
+
+</body>
+</html>
+
