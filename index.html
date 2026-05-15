@@ -1,13 +1,31 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Auto Escola Modello â€” Realize o Sonho da Sua CNH | Sorocaba</title>
-  <meta name="description" content="Auto Escola Modello em Sorocaba SP. CNH categorias A, B, AB, D. Processo Ã¡gil em ~46 dias, preÃ§o justo, instrutores de alto nÃ­vel. CFC credenciado Detran-SP A.59. â˜Ž (15) 99653-4334">
-  <meta name="keywords" content="auto escola sorocaba, CNH sorocaba, habilitaÃ§Ã£o sorocaba, categoria A moto sorocaba, CFC modello, Ã©den sorocaba">
-  <meta property="og:title" content="Auto Escola Modello â€” Realize o Sonho da Sua CNH">
-  <meta property="og:description" content="CFC credenciado em Sorocaba. Processo Ã¡gil, preÃ§o justo, atendimento nota mil.">
+  <title>Auto Escola Modello — Realize o Sonho da Sua CNH | Sorocaba</title>
+  <meta name="description" content="Auto Escola Modello em Sorocaba SP. CNH categorias A, B, AB, D. Processo ágil em ~46 dias, preço justo, instrutores de alto nível. CFC credenciado Detran-SP A.59. ☎ (15) 99653-4334">
+  <meta name="keywords" content="auto escola sorocaba, CNH sorocaba, habilitação sorocaba, categoria A moto sorocaba, CFC modello, éden sorocaba">
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="img/icone-de-volante.png">
+  <link rel="apple-touch-icon" href="img/icone-de-volante.png">
+
+  <!-- Open Graph / WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://auto-escola-modello.pages.dev">
+  <meta property="og:title" content="Auto Escola Modello — Realize o Sonho da Sua CNH">
+  <meta property="og:description" content="CFC credenciado em Sorocaba. Processo agil, preco justo, atendimento nota mil. Categorias A, B, AB, D. (15) 99653-4334">
+  <meta property="og:image" content="https://auto-escola-modello.pages.dev/img/carros.jpg">
+  <meta property="og:image:width" content="1080">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Auto Escola Modello">
+
+  <!-- Twitter / WhatsApp fallback -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Auto Escola Modello — Realize o Sonho da Sua CNH">
+  <meta name="twitter:description" content="CFC credenciado em Sorocaba. Categorias A, B, AB, D. (15) 99653-4334">
+  <meta name="twitter:image" content="https://auto-escola-modello.pages.dev/img/carros.jpg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,7 +33,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
   <style>
-    /* â”€â”€â”€ RESET & TOKENS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    /* ─── RESET & TOKENS ─────────────────────────────── */
     *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
 
     :root {
@@ -49,7 +67,7 @@
 
     img { max-width: 100%; display: block; }
 
-    /* â”€â”€â”€ UTILITY â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    /* ─── UTILITY ────────────────────────────────────── */
     .tag {
       display: inline-block;
       padding: 4px 14px;
@@ -84,7 +102,7 @@
     section { padding: 90px 6%; }
     .inner  { max-width: 1140px; margin: 0 auto; }
 
-    /* â”€â”€â”€ SCROLL REVEAL â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    /* ─── SCROLL REVEAL ──────────────────────────────── */
     .rv {
       opacity: 0;
       transform: translateY(36px);
@@ -98,7 +116,7 @@
     .rv-d4 { transition-delay:.4s; }
     .rv-d5 { transition-delay:.5s; }
 
-    /* â”€â”€â”€ STRIPE DIVIDER â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    /* ─── STRIPE DIVIDER ─────────────────────────────── */
     .stripe {
       height: 10px;
       background: repeating-linear-gradient(
@@ -108,7 +126,7 @@
       );
     }
 
-    /* â”€â”€â”€ NAV â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    /* ─── NAV ─────────────────────────────────────────── */
     .nav {
       position: fixed;
       inset: 0 0 auto 0;
@@ -194,7 +212,7 @@
     }
     .mob-menu a:hover { background:rgba(255,214,0,.1); color:var(--y); }
 
-    /* â”€â”€â”€ HERO â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    /* ─── HERO ───────────────────────────────────────── */
     .hero {
       min-height: 100vh;
       padding-top: 68px;
@@ -337,7 +355,7 @@
     }
     @keyframes road { to { transform:translateX(100px); } }
 
-    /* â”€â”€â”€ STATS BAR â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    /* ─── STATS BAR ──────────────────────────────────── */
     .stats-bar {
       background:var(--r);
       padding:20px 6%;
@@ -360,7 +378,7 @@
     .stat-l { font-size:11px; font-weight:700; opacity:.8; text-transform:uppercase; letter-spacing:.5px; }
     .stat-stars { display:flex; gap:3px; color:var(--y); font-size:12px; margin-top:1px; }
 
-    /* â”€â”€â”€ CATEGORIES â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    /* ─── CATEGORIES ─────────────────────────────────── */
     .categories { background:var(--blk); }
     .categories .sec-h { color:var(--wht); }
     .categories .sec-d { color:rgba(255,255,255,.6); }
@@ -405,7 +423,7 @@
     .cat-nm { font-size:13px; font-weight:800; color:var(--wht); text-transform:uppercase; letter-spacing:1px; margin-bottom:4px; }
     .cat-ds { font-size:12px; color:rgba(255,255,255,.45); font-weight:600; }
 
-    /* â”€â”€â”€ HOW IT WORKS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    /* ─── HOW IT WORKS ───────────────────────────────── */
     .how { background:var(--g1); position:relative; overflow:hidden; }
     .how::before {
       content:'';
@@ -454,7 +472,7 @@
     .step-t { font-weight:800; font-size:14px; margin-bottom:6px; }
     .step-d { font-size:12px; color:var(--txt2); line-height:1.5; font-weight:600; }
 
-    /* â”€â”€â”€ SERVICES â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    /* ─── SERVICES ───────────────────────────────────── */
     .services { background:var(--wht); }
 
     .svcs-grid {
@@ -521,7 +539,7 @@
     }
     .svc-btn:hover { background:var(--r); color:var(--wht); }
 
-    /* â”€â”€â”€ DIFFERENTIALS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    /* ─── DIFFERENTIALS ──────────────────────────────── */
     .diffs {
       background:var(--y);
       position:relative; overflow:hidden;
@@ -564,7 +582,7 @@
     .diff-t { font-size:15px; font-weight:900; margin-bottom:4px; }
     .diff-d { font-size:13px; color:var(--txt2); line-height:1.5; font-weight:600; }
 
-    /* â”€â”€â”€ FLEET (NOSSA FROTA) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    /* ─── FLEET (NOSSA FROTA) ────────────────────────── */
     .fleet { background: var(--n); }
     .fleet .sec-h { color: var(--wht); }
     .fleet .sec-d { color: rgba(255,255,255,.65); }
@@ -682,7 +700,7 @@
       .fac-photo-duo img { height: 180px; }
     }
 
-    /* â”€â”€â”€ TESTIMONIALS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    /* ─── TESTIMONIALS ───────────────────────────────── */
     .testies { background:var(--blk); overflow:hidden; }
     .testies .sec-h { color:var(--wht); }
     .testies .sec-d { color:rgba(255,255,255,.6); }
@@ -763,7 +781,7 @@
     .testi-nm { font-size:14px; font-weight:900; color:var(--wht); }
     .testi-inf { font-size:11px; color:rgba(255,255,255,.45); font-weight:600; }
 
-    /* â”€â”€â”€ RESOURCES â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    /* ─── RESOURCES ──────────────────────────────────── */
     .resources { background:var(--g1); }
 
     .res-grid {
@@ -799,7 +817,7 @@
     .res-ds { font-size:12px; color:var(--txt2); font-weight:600; }
     .res-arr { margin-left:auto; color:var(--txt2); font-size:13px; flex-shrink:0; }
 
-    /* â”€â”€â”€ LOCATION â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    /* ─── LOCATION ───────────────────────────────────── */
     .location { background:var(--wht); }
 
     .loc-grid {
@@ -861,7 +879,7 @@
     .hrs-row .tm { color:var(--wht); font-weight:800; }
     .hrs-row .cl { color:#ef4444; font-weight:800; }
 
-    /* â”€â”€â”€ FOOTER â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    /* ─── FOOTER ──────────────────────────────────────── */
     .footer {
       background:var(--blk);
       border-top:4px solid var(--y);
@@ -937,7 +955,7 @@
       flex-wrap:wrap; gap:10px;
     }
 
-    /* â”€â”€â”€ FLOATING WA â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    /* ─── FLOATING WA ────────────────────────────────── */
     .wa-float {
       position:fixed; bottom:26px; right:26px; z-index:9999;
       display:flex; align-items:center; gap:10px;
@@ -956,7 +974,7 @@
       50%      { box-shadow:0 8px 52px rgba(37,211,102,.7), 0 0 0 14px rgba(37,211,102,.08); }
     }
 
-    /* â”€â”€â”€ RESPONSIVE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+    /* ─── RESPONSIVE ──────────────────────────────────── */
     @media(max-width:1024px) {
       .cats-grid { grid-template-columns:repeat(3,1fr); }
       .steps { grid-template-columns:repeat(3,1fr); }
@@ -1002,7 +1020,7 @@
 </head>
 <body>
 
-<!-- â•â•â• NAV â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══ NAV ═══════════════════════════════════════════════ -->
 <nav class="nav">
   <a href="#" class="nav-logo" aria-label="Auto Escola Modello">
     <img src="img/icone-de-volante.png" alt="" aria-hidden="true">
@@ -1015,12 +1033,12 @@
   <ul class="nav-links">
     <li><a href="#categorias">Categorias</a></li>
     <li><a href="#como-funciona">Como Funciona</a></li>
-    <li><a href="#servicos">ServiÃ§os</a></li>
+    <li><a href="#servicos">Serviços</a></li>
     <li><a href="#frota">Frota</a></li>
-    <li><a href="#depoimentos">AvaliaÃ§Ãµes</a></li>
-    <li><a href="#localizacao">LocalizaÃ§Ã£o</a></li>
-    <li><a href="https://wa.me/5515996534334?text=OlÃ¡!+Quero+um+orÃ§amento+para+a+CNH." target="_blank" rel="noopener" class="nav-cta">
-      <i class="fab fa-whatsapp"></i> OrÃ§amento
+    <li><a href="#depoimentos">Avaliações</a></li>
+    <li><a href="#localizacao">Localização</a></li>
+    <li><a href="https://wa.me/5515996534334?text=Olá!+Quero+um+orçamento+para+a+CNH." target="_blank" rel="noopener" class="nav-cta">
+      <i class="fab fa-whatsapp"></i> Orçamento
     </a></li>
   </ul>
 
@@ -1034,24 +1052,24 @@
   <ul>
     <li><a href="#categorias"  class="ml">Categorias</a></li>
     <li><a href="#como-funciona" class="ml">Como Funciona</a></li>
-    <li><a href="#servicos"    class="ml">ServiÃ§os</a></li>
+    <li><a href="#servicos"    class="ml">Serviços</a></li>
     <li><a href="#frota"       class="ml">Frota</a></li>
-    <li><a href="#depoimentos" class="ml">AvaliaÃ§Ãµes</a></li>
-    <li><a href="#localizacao" class="ml">LocalizaÃ§Ã£o</a></li>
+    <li><a href="#depoimentos" class="ml">Avaliações</a></li>
+    <li><a href="#localizacao" class="ml">Localização</a></li>
   </ul>
-  <a href="https://wa.me/5515996534334?text=OlÃ¡!+Quero+um+orÃ§amento+para+a+CNH." target="_blank" rel="noopener" class="btn-wa" style="justify-content:center">
+  <a href="https://wa.me/5515996534334?text=Olá!+Quero+um+orçamento+para+a+CNH." target="_blank" rel="noopener" class="btn-wa" style="justify-content:center">
     <i class="fab fa-whatsapp"></i> Fale pelo WhatsApp
   </a>
 </div>
 
-<!-- â•â•â• HERO â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-<section class="hero" id="inicio" aria-label="PÃ¡gina inicial">
+<!-- ═══ HERO ════════════════════════════════════════════ -->
+<section class="hero" id="inicio" aria-label="Página inicial">
 
-  <!-- Left â€” dark panel -->
+  <!-- Left — dark panel -->
   <div class="hero-left">
     <div class="hero-badge rv">
       <i class="fas fa-shield-halved"></i>
-      CFC Credenciado Detran-SP Â· A.59
+      CFC Credenciado Detran-SP · A.59
     </div>
 
     <h1 class="hero-h rv rv-d1">
@@ -1062,13 +1080,13 @@
     </h1>
 
     <p class="hero-sub rv rv-d2">
-      Processo Ã¡gil, preÃ§o que cabe no bolso e instrutores de alto nÃ­vel.
-      Habilitamos vocÃª com atenÃ§Ã£o total â€” em Sorocaba, Ã‰den.
+      Processo ágil, preço que cabe no bolso e instrutores de alto nível.
+      Habilitamos você com atenção total — em Sorocaba, Éden.
     </p>
 
     <div class="hero-btns rv rv-d3">
-      <a href="https://wa.me/5515996534334?text=OlÃ¡!+Quero+um+orÃ§amento+para+a+CNH." target="_blank" rel="noopener" class="btn-wa">
-        <i class="fab fa-whatsapp"></i> OrÃ§amento GrÃ¡tis
+      <a href="https://wa.me/5515996534334?text=Olá!+Quero+um+orçamento+para+a+CNH." target="_blank" rel="noopener" class="btn-wa">
+        <i class="fab fa-whatsapp"></i> Orçamento Grátis
       </a>
       <a href="#categorias" class="btn-ghost">
         <i class="fas fa-chevron-down"></i> Ver Categorias
@@ -1076,16 +1094,16 @@
     </div>
   </div>
 
-  <!-- Right â€” yellow diagonal panel -->
+  <!-- Right — yellow diagonal panel -->
   <div class="hero-right">
     <div class="hero-wheel-wrap rv rv-d2">
       <!-- Steering wheel icon -->
-      <img class="hero-wheel" src="img/icone-de-volante.png" alt="Volante â€” Auto Escola Modello" width="220" height="220">
+      <img class="hero-wheel" src="img/icone-de-volante.png" alt="Volante — Auto Escola Modello" width="220" height="220">
 
       <div class="hero-pills">
         <div class="hero-pill">
-          <div class="pill-n">4.5â˜…</div>
-          <div class="pill-l">77 AvaliaÃ§Ãµes</div>
+          <div class="pill-n">4.5★</div>
+          <div class="pill-l">77 Avaliações</div>
         </div>
         <div class="hero-pill">
           <div class="pill-n">~46</div>
@@ -1105,7 +1123,7 @@
 
 <div class="stripe" aria-hidden="true"></div>
 
-<!-- â•â•â• STATS BAR â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══ STATS BAR ═══════════════════════════════════════ -->
 <div class="stats-bar" aria-label="Destaques">
   <div class="stats-inner">
     <div class="stat-it rv">
@@ -1117,21 +1135,21 @@
           <i class="fas fa-star"></i><i class="fas fa-star"></i>
           <i class="fas fa-star-half-stroke"></i>
         </div>
-        <div class="stat-l">77 AvaliaÃ§Ãµes Google</div>
+        <div class="stat-l">77 Avaliações Google</div>
       </div>
     </div>
     <div class="stat-it rv rv-d1">
       <i class="fas fa-bolt" aria-hidden="true"></i>
       <div>
         <div class="stat-v">~46 dias</div>
-        <div class="stat-l">Processo Ãgil</div>
+        <div class="stat-l">Processo Ágil</div>
       </div>
     </div>
     <div class="stat-it rv rv-d2">
       <i class="fas fa-id-card" aria-hidden="true"></i>
       <div>
         <div class="stat-v">5 Categorias</div>
-        <div class="stat-l">A Â· B Â· AB Â· AD Â· D</div>
+        <div class="stat-l">A · B · AB · AD · D</div>
       </div>
     </div>
     <div class="stat-it rv rv-d3">
@@ -1144,57 +1162,57 @@
   </div>
 </div>
 
-<!-- â•â•â• CATEGORIES â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══ CATEGORIES ═══════════════════════════════════════ -->
 <section class="categories" id="categorias" aria-labelledby="cats-heading">
   <div class="inner">
     <div class="rv">
-      <span class="tag tag-y">HabilitaÃ§Ã£o</span>
+      <span class="tag tag-y">Habilitação</span>
       <h2 class="sec-h" id="cats-heading">ESCOLHA SUA <em>CATEGORIA</em></h2>
-      <p class="sec-d">Oferecemos todas as principais categorias de CNH â€” de moto atÃ© Ã´nibus, a Modello tem a certa para vocÃª.</p>
+      <p class="sec-d">Oferecemos todas as principais categorias de CNH — de moto até ônibus, a Modello tem a certa para você.</p>
     </div>
 
     <div class="cats-grid">
       <div class="cat-card rv">
-        <span class="cat-emoji" aria-hidden="true">ðŸï¸</span>
+        <span class="cat-emoji" aria-hidden="true">🏍️</span>
         <span class="cat-ltr">A</span>
         <div class="cat-nm">Moto</div>
         <div class="cat-ds">Motocicletas e similares</div>
       </div>
       <div class="cat-card rv rv-d1">
-        <span class="cat-emoji" aria-hidden="true">ðŸš—</span>
+        <span class="cat-emoji" aria-hidden="true">🚗</span>
         <span class="cat-ltr">B</span>
         <div class="cat-nm">Carro</div>
-        <div class="cat-ds">AutomÃ³veis e caminhonetes</div>
+        <div class="cat-ds">Automóveis e caminhonetes</div>
       </div>
       <div class="cat-card rv rv-d2">
-        <span class="cat-emoji" aria-hidden="true">ðŸš—ðŸï¸</span>
+        <span class="cat-emoji" aria-hidden="true">🚗🏍️</span>
         <span class="cat-ltr">AB</span>
         <div class="cat-nm">Carro + Moto</div>
         <div class="cat-ds">Combo: as duas de uma vez</div>
       </div>
       <div class="cat-card rv rv-d3">
-        <span class="cat-emoji" aria-hidden="true">ðŸï¸ðŸšŒ</span>
+        <span class="cat-emoji" aria-hidden="true">🏍️🚌</span>
         <span class="cat-ltr">AD</span>
-        <div class="cat-nm">Moto + Ã”nibus</div>
-        <div class="cat-ds">HabilitaÃ§Ã£o ampliada</div>
+        <div class="cat-nm">Moto + Ônibus</div>
+        <div class="cat-ds">Habilitação ampliada</div>
       </div>
       <div class="cat-card rv rv-d4">
-        <span class="cat-emoji" aria-hidden="true">ðŸšŒ</span>
+        <span class="cat-emoji" aria-hidden="true">🚌</span>
         <span class="cat-ltr">D</span>
-        <div class="cat-nm">Ã”nibus</div>
+        <div class="cat-nm">Ônibus</div>
         <div class="cat-ds">Transporte de passageiros</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- â•â•â• HOW IT WORKS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══ HOW IT WORKS ═════════════════════════════════════ -->
 <section class="how" id="como-funciona" aria-labelledby="how-heading">
   <div class="inner">
     <div class="rv">
       <span class="tag tag-r">Processo</span>
       <h2 class="sec-h" id="how-heading">COMO <em>FUNCIONA</em></h2>
-      <p class="sec-d">Da consulta Ã  CNH na mÃ£o â€” rÃ¡pido, simples e sem burocracia desnecessÃ¡ria.</p>
+      <p class="sec-d">Da consulta à CNH na mão — rápido, simples e sem burocracia desnecessária.</p>
     </div>
 
     <div class="steps">
@@ -1203,128 +1221,128 @@
           <i class="fas fa-comments" aria-hidden="true"></i>
           <span class="step-badge">1</span>
         </div>
-        <div class="step-t">Consulta GrÃ¡tis</div>
-        <div class="step-d">Fale com a gente pelo WhatsApp. Tire dÃºvidas sem compromisso.</div>
+        <div class="step-t">Consulta Grátis</div>
+        <div class="step-d">Fale com a gente pelo WhatsApp. Tire dúvidas sem compromisso.</div>
       </div>
       <div class="step rv rv-d1">
         <div class="step-ico">
           <i class="fas fa-file-signature" aria-hidden="true"></i>
           <span class="step-badge">2</span>
         </div>
-        <div class="step-t">MatrÃ­cula</div>
-        <div class="step-d">DocumentaÃ§Ã£o simples. Ã€ vista ou em atÃ© 8x na maquininha.</div>
+        <div class="step-t">Matrícula</div>
+        <div class="step-d">Documentação simples. À vista ou em até 8x na maquininha.</div>
       </div>
       <div class="step rv rv-d2">
         <div class="step-ico">
           <i class="fas fa-book-open" aria-hidden="true"></i>
           <span class="step-badge">3</span>
         </div>
-        <div class="step-t">Aulas TeÃ³ricas</div>
-        <div class="step-d">ConteÃºdo completo com instrutores experientes e didÃ¡ticos.</div>
+        <div class="step-t">Aulas Teóricas</div>
+        <div class="step-d">Conteúdo completo com instrutores experientes e didáticos.</div>
       </div>
       <div class="step rv rv-d3">
         <div class="step-ico">
           <i class="fas fa-car" aria-hidden="true"></i>
           <span class="step-badge">4</span>
         </div>
-        <div class="step-t">Aulas PrÃ¡ticas</div>
-        <div class="step-d">2 aulas com veÃ­culos da frota e instrutores super pacientes.</div>
+        <div class="step-t">Aulas Práticas</div>
+        <div class="step-d">2 aulas com veículos da frota e instrutores super pacientes.</div>
       </div>
       <div class="step rv rv-d4">
         <div class="step-ico">
           <i class="fas fa-id-card" aria-hidden="true"></i>
           <span class="step-badge">5</span>
         </div>
-        <div class="step-t">CNH na MÃ£o!</div>
-        <div class="step-d">Aprovado! Cuidamos da emissÃ£o da sua habilitaÃ§Ã£o.</div>
+        <div class="step-t">CNH na Mão!</div>
+        <div class="step-d">Aprovado! Cuidamos da emissão da sua habilitação.</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- â•â•â• SERVICES â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══ SERVICES ════════════════════════════════════════ -->
 <section class="services" id="servicos" aria-labelledby="svcs-heading">
   <div class="inner">
     <div class="rv">
-      <span class="tag tag-n">ServiÃ§os</span>
+      <span class="tag tag-n">Serviços</span>
       <h2 class="sec-h" id="svcs-heading">O QUE <em>OFERECEMOS</em></h2>
-      <p class="sec-d">Da primeira habilitaÃ§Ã£o atÃ© recuperaÃ§Ã£o de CNH cassada â€” a Modello resolve.</p>
+      <p class="sec-d">Da primeira habilitação até recuperação de CNH cassada — a Modello resolve.</p>
     </div>
 
     <div class="svcs-grid">
 
-      <!-- 1Âª HabilitaÃ§Ã£o -->
+      <!-- 1ª Habilitação -->
       <div class="svc rv">
         <div class="svc-head">
           <div class="svc-ico"><i class="fas fa-star" aria-hidden="true"></i></div>
           <div>
-            <div class="svc-ht">1Âª HabilitaÃ§Ã£o</div>
+            <div class="svc-ht">1ª Habilitação</div>
             <div class="svc-hs">Para quem nunca teve CNH</div>
           </div>
         </div>
         <div class="svc-body">
-          <p class="svc-desc">Tem 18 anos ou mais e quer tirar a CNH pela primeira vez? Cuidamos de todo o processo, do inÃ­cio ao fim.</p>
-          <div class="inc-t">âœ… Incluso no pacote</div>
-          <div class="inc-row yes"><i class="fas fa-check-circle"></i> 1 Exame TeÃ³rico</div>
-          <div class="inc-row yes"><i class="fas fa-check-circle"></i> 2 Aulas PrÃ¡ticas</div>
-          <div class="inc-row yes"><i class="fas fa-check-circle"></i> 1 Exame PrÃ¡tico</div>
-          <div class="inc-row yes"><i class="fas fa-check-circle"></i> EmissÃ£o da CNH</div>
-          <div class="inc-t">âŒ NÃ£o incluso</div>
-          <div class="inc-row no"><i class="fas fa-times-circle"></i> Exame MÃ©dico</div>
-          <div class="inc-row no"><i class="fas fa-times-circle"></i> Exame PsicotÃ©cnico</div>
-          <div class="inc-row no"><i class="fas fa-times-circle"></i> Exame ToxicolÃ³gico</div>
-          <a href="https://wa.me/5515996534334?text=OlÃ¡!+Tenho+interesse+na+1Âª+HabilitaÃ§Ã£o." target="_blank" rel="noopener" class="svc-btn">
+          <p class="svc-desc">Tem 18 anos ou mais e quer tirar a CNH pela primeira vez? Cuidamos de todo o processo, do início ao fim.</p>
+          <div class="inc-t">✅ Incluso no pacote</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> 1 Exame Teórico</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> 2 Aulas Práticas</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> 1 Exame Prático</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> Emissão da CNH</div>
+          <div class="inc-t">❌ Não incluso</div>
+          <div class="inc-row no"><i class="fas fa-times-circle"></i> Exame Médico</div>
+          <div class="inc-row no"><i class="fas fa-times-circle"></i> Exame Psicotécnico</div>
+          <div class="inc-row no"><i class="fas fa-times-circle"></i> Exame Toxicológico</div>
+          <a href="https://wa.me/5515996534334?text=Olá!+Tenho+interesse+na+1ª+Habilitação." target="_blank" rel="noopener" class="svc-btn">
             <i class="fab fa-whatsapp"></i> Quero minha CNH!
           </a>
         </div>
       </div>
 
-      <!-- AdiÃ§Ã£o de Categoria -->
+      <!-- Adição de Categoria -->
       <div class="svc rv rv-d1">
         <div class="svc-head">
           <div class="svc-ico"><i class="fas fa-plus-circle" aria-hidden="true"></i></div>
           <div>
-            <div class="svc-ht">AdiÃ§Ã£o de Categoria</div>
-            <div class="svc-hs">Amplie sua habilitaÃ§Ã£o</div>
+            <div class="svc-ht">Adição de Categoria</div>
+            <div class="svc-hs">Amplie sua habilitação</div>
           </div>
         </div>
         <div class="svc-body">
-          <p class="svc-desc">JÃ¡ tem CNH e quer adicionar moto, Ã´nibus ou outra categoria? A Modello cuida de toda a burocracia.</p>
-          <div class="inc-t">Categorias disponÃ­veis</div>
-          <div class="inc-row yes"><i class="fas fa-check-circle"></i> A â€” Moto</div>
-          <div class="inc-row yes"><i class="fas fa-check-circle"></i> B â€” Carro</div>
-          <div class="inc-row yes"><i class="fas fa-check-circle"></i> AB â€” Moto + Carro</div>
-          <div class="inc-row yes"><i class="fas fa-check-circle"></i> AD â€” Moto + Ã”nibus</div>
-          <div class="inc-row yes"><i class="fas fa-check-circle"></i> D â€” Ã”nibus</div>
+          <p class="svc-desc">Já tem CNH e quer adicionar moto, ônibus ou outra categoria? A Modello cuida de toda a burocracia.</p>
+          <div class="inc-t">Categorias disponíveis</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> A — Moto</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> B — Carro</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> AB — Moto + Carro</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> AD — Moto + Ônibus</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> D — Ônibus</div>
           <div class="inc-t">Pagamento</div>
-          <div class="inc-row yes"><i class="fas fa-check-circle"></i> Ã€ vista ou atÃ© 8x na maquininha</div>
-          <a href="https://wa.me/5515996534334?text=OlÃ¡!+Quero+adicionar+uma+categoria+Ã +minha+CNH." target="_blank" rel="noopener" class="svc-btn">
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> À vista ou até 8x na maquininha</div>
+          <a href="https://wa.me/5515996534334?text=Olá!+Quero+adicionar+uma+categoria+à+minha+CNH." target="_blank" rel="noopener" class="svc-btn">
             <i class="fab fa-whatsapp"></i> Ampliar minha CNH
           </a>
         </div>
       </div>
 
-      <!-- Processo de CassaÃ§Ã£o -->
+      <!-- Processo de Cassação -->
       <div class="svc rv rv-d2">
         <div class="svc-head">
           <div class="svc-ico"><i class="fas fa-rotate-left" aria-hidden="true"></i></div>
           <div>
-            <div class="svc-ht">Proc. de CassaÃ§Ã£o</div>
-            <div class="svc-hs">Recupere sua habilitaÃ§Ã£o</div>
+            <div class="svc-ht">Proc. de Cassação</div>
+            <div class="svc-hs">Recupere sua habilitação</div>
           </div>
         </div>
         <div class="svc-body">
-          <p class="svc-desc">Teve a CNH cassada? A Modello conduz todo o processo de recuperaÃ§Ã£o â€” categorias A, B, D, AB e AD.</p>
-          <div class="inc-t">âœ… Incluso no pacote</div>
-          <div class="inc-row yes"><i class="fas fa-check-circle"></i> 1 Exame TeÃ³rico</div>
-          <div class="inc-row yes"><i class="fas fa-check-circle"></i> 2 Aulas PrÃ¡ticas</div>
-          <div class="inc-row yes"><i class="fas fa-check-circle"></i> 1 Exame PrÃ¡tico</div>
-          <div class="inc-row yes"><i class="fas fa-check-circle"></i> EmissÃ£o da CNH</div>
-          <div class="inc-t">âŒ NÃ£o incluso</div>
-          <div class="inc-row no"><i class="fas fa-times-circle"></i> Exame MÃ©dico</div>
-          <div class="inc-row no"><i class="fas fa-times-circle"></i> Exame PsicotÃ©cnico</div>
-          <div class="inc-row no"><i class="fas fa-times-circle"></i> Exame ToxicolÃ³gico</div>
-          <a href="https://wa.me/5515996534334?text=OlÃ¡!+Preciso+do+processo+de+cassaÃ§Ã£o+de+CNH." target="_blank" rel="noopener" class="svc-btn">
+          <p class="svc-desc">Teve a CNH cassada? A Modello conduz todo o processo de recuperação — categorias A, B, D, AB e AD.</p>
+          <div class="inc-t">✅ Incluso no pacote</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> 1 Exame Teórico</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> 2 Aulas Práticas</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> 1 Exame Prático</div>
+          <div class="inc-row yes"><i class="fas fa-check-circle"></i> Emissão da CNH</div>
+          <div class="inc-t">❌ Não incluso</div>
+          <div class="inc-row no"><i class="fas fa-times-circle"></i> Exame Médico</div>
+          <div class="inc-row no"><i class="fas fa-times-circle"></i> Exame Psicotécnico</div>
+          <div class="inc-row no"><i class="fas fa-times-circle"></i> Exame Toxicológico</div>
+          <a href="https://wa.me/5515996534334?text=Olá!+Preciso+do+processo+de+cassação+de+CNH." target="_blank" rel="noopener" class="svc-btn">
             <i class="fab fa-whatsapp"></i> Recuperar minha CNH
           </a>
         </div>
@@ -1336,7 +1354,7 @@
 
 <div class="stripe" aria-hidden="true"></div>
 
-<!-- â•â•â• DIFFERENTIALS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══ DIFFERENTIALS ════════════════════════════════════ -->
 <section class="diffs" id="diferenciais" aria-labelledby="diffs-heading">
   <div class="inner">
     <div class="rv">
@@ -1349,56 +1367,56 @@
       <div class="diff rv">
         <div class="diff-ico"><i class="fas fa-bolt" aria-hidden="true"></i></div>
         <div>
-          <div class="diff-t">Processo Ãgil</div>
-          <div class="diff-d">Muitos alunos concluem em ~46 dias. RÃ¡pido, sem enrolaÃ§Ã£o e com toda a qualidade.</div>
+          <div class="diff-t">Processo Ágil</div>
+          <div class="diff-d">Muitos alunos concluem em ~46 dias. Rápido, sem enrolação e com toda a qualidade.</div>
         </div>
       </div>
       <div class="diff rv rv-d1">
         <div class="diff-ico"><i class="fas fa-clock" aria-hidden="true"></i></div>
         <div>
-          <div class="diff-t">HorÃ¡rios FlexÃ­veis</div>
-          <div class="diff-d">Aulas marcadas conforme a sua agenda. VocÃª nÃ£o para de trabalhar para tirar a CNH.</div>
+          <div class="diff-t">Horários Flexíveis</div>
+          <div class="diff-d">Aulas marcadas conforme a sua agenda. Você não para de trabalhar para tirar a CNH.</div>
         </div>
       </div>
       <div class="diff rv rv-d2">
         <div class="diff-ico"><i class="fas fa-heart" aria-hidden="true"></i></div>
         <div>
           <div class="diff-t">Atendimento Nota 10</div>
-          <div class="diff-d">Da recepÃ§Ã£o aos instrutores â€” todo mundo acolhedor, prestativo e com muita paciÃªncia.</div>
+          <div class="diff-d">Da recepção aos instrutores — todo mundo acolhedor, prestativo e com muita paciência.</div>
         </div>
       </div>
       <div class="diff rv rv-d3">
         <div class="diff-ico"><i class="fas fa-wallet" aria-hidden="true"></i></div>
         <div>
-          <div class="diff-t">PreÃ§o Justo</div>
-          <div class="diff-d">Valor que cabe no bolso. Ã€ vista ou parcelado em atÃ© 8x com juros na maquininha.</div>
+          <div class="diff-t">Preço Justo</div>
+          <div class="diff-d">Valor que cabe no bolso. À vista ou parcelado em até 8x com juros na maquininha.</div>
         </div>
       </div>
       <div class="diff rv rv-d4">
         <div class="diff-ico"><i class="fas fa-user-tie" aria-hidden="true"></i></div>
         <div>
           <div class="diff-t">Instrutores de Elite</div>
-          <div class="diff-d">Batista, Milton, Davi â€” reconhecidos nas avaliaÃ§Ãµes pelo profissionalismo e didÃ¡tica impecÃ¡vel.</div>
+          <div class="diff-d">Batista, Milton, Davi — reconhecidos nas avaliações pelo profissionalismo e didática impecável.</div>
         </div>
       </div>
       <div class="diff rv rv-d5">
-        <div class="diff-ico" style="font-size:26px; color:inherit; background:var(--blk)">ðŸ³ï¸â€ðŸŒˆ</div>
+        <div class="diff-ico" style="font-size:26px; color:inherit; background:var(--blk)">🏳️‍🌈</div>
         <div>
-          <div class="diff-t">EspaÃ§o Inclusivo</div>
-          <div class="diff-d">Empresa LGBTQ+ friendly, de empreendedoras. Aqui todo mundo Ã© bem-vindo e tratado com respeito.</div>
+          <div class="diff-t">Espaço Inclusivo</div>
+          <div class="diff-d">Empresa LGBTQ+ friendly, de empreendedoras. Aqui todo mundo é bem-vindo e tratado com respeito.</div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- â•â•â• FLEET â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══ FLEET ══════════════════════════════════════════════ -->
 <section class="fleet" id="frota" aria-labelledby="fleet-heading">
   <div class="inner">
     <div class="rv">
       <span class="tag tag-y">Nossa Frota</span>
-      <h2 class="sec-h" id="fleet-heading">VEÃCULOS <em>MODERNOS</em> E BEM CONSERVADOS</h2>
-      <p class="sec-d">Treine com conforto e seguranÃ§a. Nossa frota Ã© mantida em excelente estado para que vocÃª aprenda com qualidade.</p>
+      <h2 class="sec-h" id="fleet-heading">VEÍCULOS <em>MODERNOS</em> E BEM CONSERVADOS</h2>
+      <p class="sec-d">Treine com conforto e segurança. Nossa frota é mantida em excelente estado para que você aprenda com qualidade.</p>
     </div>
 
     <div class="fleet-accordion rv rv-d1">
@@ -1408,16 +1426,16 @@
         <button class="fac-hd" aria-expanded="false" aria-controls="fac-carros">
           <span class="fac-icon-box"><i class="fas fa-car" aria-hidden="true"></i></span>
           <span class="fac-title">Carros</span>
-          <span class="fac-sub">Renault Logan Â· Sandero Â· Fiat Kwid</span>
+          <span class="fac-sub">Renault Logan · Sandero · Fiat Kwid</span>
           <span class="fac-chevron"><i class="fas fa-chevron-down" aria-hidden="true"></i></span>
         </button>
         <div class="fac-body" id="fac-carros" role="region">
           <div class="fac-photo-wrap">
-            <img src="img/carros.jpg" alt="Frota de carros da Auto Escola Modello â€” Renault Logan, Sandero e Fiat Kwid" loading="lazy">
+            <img src="img/carros.jpg" alt="Frota de carros da Auto Escola Modello — Renault Logan, Sandero e Fiat Kwid" loading="lazy">
           </div>
           <div class="fac-info-row">
             <span class="fac-badge">Categoria B</span>
-            Renault Logan Â· Renault Sandero Â· Fiat Kwid â€” veÃ­culos modernos com identidade visual da escola
+            Renault Logan · Renault Sandero · Fiat Kwid — veículos modernos com identidade visual da escola
           </div>
         </div>
       </div>
@@ -1427,36 +1445,36 @@
         <button class="fac-hd" aria-expanded="false" aria-controls="fac-motos">
           <span class="fac-icon-box"><i class="fas fa-motorcycle" aria-hidden="true"></i></span>
           <span class="fac-title">Motos</span>
-          <span class="fac-sub">Honda vermelha Â· preta Â· azul</span>
+          <span class="fac-sub">Honda vermelha · preta · azul</span>
           <span class="fac-chevron"><i class="fas fa-chevron-down" aria-hidden="true"></i></span>
         </button>
         <div class="fac-body" id="fac-motos" role="region">
           <div class="fac-photo-wrap">
-            <img src="img/motos.jpg" alt="Frota de motos Honda da Auto Escola Modello â€” vermelha, preta e azul" loading="lazy">
+            <img src="img/motos.jpg" alt="Frota de motos Honda da Auto Escola Modello — vermelha, preta e azul" loading="lazy">
           </div>
           <div class="fac-info-row">
             <span class="fac-badge">Categoria A</span>
-            Honda vermelha Â· Honda preta Â· Honda azul â€” motos modernas para formaÃ§Ã£o segura
+            Honda vermelha · Honda preta · Honda azul — motos modernas para formação segura
           </div>
         </div>
       </div>
 
-      <!-- Ã”NIBUS -->
+      <!-- ÔNIBUS -->
       <div class="fac-item">
         <button class="fac-hd" aria-expanded="false" aria-controls="fac-onibus">
           <span class="fac-icon-box"><i class="fas fa-bus" aria-hidden="true"></i></span>
-          <span class="fac-title">Ã”nibus</span>
-          <span class="fac-sub">Mascarello Â· Placa DJE 4390</span>
+          <span class="fac-title">Ônibus</span>
+          <span class="fac-sub">Mascarello · Placa DJE 4390</span>
           <span class="fac-chevron"><i class="fas fa-chevron-down" aria-hidden="true"></i></span>
         </button>
         <div class="fac-body" id="fac-onibus" role="region">
           <div class="fac-photo-duo">
-            <img src="img/onibus.png" alt="Ã”nibus Mascarello da Auto Escola Modello" loading="lazy">
-            <img src="img/onibus.jpeg" alt="Ã”nibus Mascarello DJE 4390 â€” Auto Escola Modello" loading="lazy">
+            <img src="img/onibus.png" alt="Ônibus Mascarello da Auto Escola Modello" loading="lazy">
+            <img src="img/onibus.jpeg" alt="Ônibus Mascarello DJE 4390 — Auto Escola Modello" loading="lazy">
           </div>
           <div class="fac-info-row">
-            <span class="fac-badge">Cat. D Â· AD</span>
-            Mascarello Â· Placa DJE 4390 â€” Ã´nibus completo para formaÃ§Ã£o de motoristas profissionais
+            <span class="fac-badge">Cat. D · AD</span>
+            Mascarello · Placa DJE 4390 — ônibus completo para formação de motoristas profissionais
           </div>
         </div>
       </div>
@@ -1467,16 +1485,16 @@
 
 <div class="stripe" aria-hidden="true"></div>
 
-<!-- â•â•â• TESTIMONIALS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══ TESTIMONIALS ═════════════════════════════════════ -->
 <section class="testies" id="depoimentos" aria-labelledby="testi-heading">
   <div class="inner">
     <div class="rv">
-      <span class="tag tag-y">AvaliaÃ§Ãµes</span>
+      <span class="tag tag-y">Avaliações</span>
       <h2 class="sec-h" id="testi-heading" style="color:var(--wht)">O QUE NOSSOS <em>ALUNOS DIZEM</em></h2>
-      <p class="sec-d">AvaliaÃ§Ãµes reais de quem jÃ¡ passou pela Modello e fez o sonho da CNH acontecer.</p>
+      <p class="sec-d">Avaliações reais de quem já passou pela Modello e fez o sonho da CNH acontecer.</p>
     </div>
 
-    <div class="google-bar rv" role="img" aria-label="4.5 estrelas em 77 avaliaÃ§Ãµes no Google">
+    <div class="google-bar rv" role="img" aria-label="4.5 estrelas em 77 avaliações no Google">
       <div class="g-num" aria-hidden="true">4.5</div>
       <div class="g-info">
         <div class="g-stars" aria-hidden="true">
@@ -1484,8 +1502,8 @@
           <i class="fas fa-star"></i><i class="fas fa-star"></i>
           <i class="fas fa-star-half-stroke"></i>
         </div>
-        <div class="g-ct">77 avaliaÃ§Ãµes no Google</div>
-        <div class="g-sub">Auto Escola CFC Modello Â· Sorocaba, SP</div>
+        <div class="g-ct">77 avaliações no Google</div>
+        <div class="g-sub">Auto Escola CFC Modello · Sorocaba, SP</div>
       </div>
       <a href="https://maps.google.com/?q=Auto+Escola+CFC+Modello+Sorocaba" target="_blank" rel="noopener" class="g-btn">
         <i class="fab fa-google" style="color:#4285F4" aria-hidden="true"></i>
@@ -1496,65 +1514,65 @@
     <div class="testi-grid">
 
       <div class="testi rv">
-        <div class="testi-gbadge" aria-label="AvaliaÃ§Ã£o do Google"><i class="fab fa-google" aria-hidden="true"></i> Google</div>
+        <div class="testi-gbadge" aria-label="Avaliação do Google"><i class="fab fa-google" aria-hidden="true"></i> Google</div>
         <div class="testi-stars" aria-label="5 estrelas">
           <i class="fas fa-star"></i><i class="fas fa-star"></i>
           <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
         </div>
-        <p class="testi-txt"><span class="testi-q" aria-hidden="true">"</span>Realizei a adiÃ§Ã£o da categoria A. Por ter flexibilidade de horÃ¡rio, finalizei tudo em 46 dias! As meninas do atendimento sÃ£o bem atenciosas e o custo-benefÃ­cio da escola Ã© excelente.</p>
+        <p class="testi-txt"><span class="testi-q" aria-hidden="true">"</span>Realizei a adição da categoria A. Por ter flexibilidade de horário, finalizei tudo em 46 dias! As meninas do atendimento são bem atenciosas e o custo-benefício da escola é excelente.</p>
         <div class="testi-author">
           <div class="testi-av" aria-hidden="true">M</div>
           <div>
-            <div class="testi-nm">MarÃ­lia Cardoso</div>
-            <div class="testi-inf">AdiÃ§Ã£o Categoria A Â· 4 meses atrÃ¡s</div>
+            <div class="testi-nm">Marília Cardoso</div>
+            <div class="testi-inf">Adição Categoria A · 4 meses atrás</div>
           </div>
         </div>
       </div>
 
       <div class="testi rv rv-d1">
-        <div class="testi-gbadge" aria-label="AvaliaÃ§Ã£o do Google"><i class="fab fa-google" aria-hidden="true"></i> Google</div>
+        <div class="testi-gbadge" aria-label="Avaliação do Google"><i class="fab fa-google" aria-hidden="true"></i> Google</div>
         <div class="testi-stars" aria-label="5 estrelas">
           <i class="fas fa-star"></i><i class="fas fa-star"></i>
           <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
         </div>
-        <p class="testi-txt"><span class="testi-q" aria-hidden="true">"</span>Minha experiÃªncia foi a melhor possÃ­vel do inÃ­cio ao fim! Aulas marcadas com agilidade. ParabÃ©ns ao instrutor Batista â€” excelente profissional â€” e Ã  Edna pelo atendimento impecÃ¡vel.</p>
+        <p class="testi-txt"><span class="testi-q" aria-hidden="true">"</span>Minha experiência foi a melhor possível do início ao fim! Aulas marcadas com agilidade. Parabéns ao instrutor Batista — excelente profissional — e à Edna pelo atendimento impecável.</p>
         <div class="testi-author">
           <div class="testi-av" aria-hidden="true">L</div>
           <div>
             <div class="testi-nm">Leonardo Cristiano</div>
-            <div class="testi-inf">AdiÃ§Ã£o de Categoria Â· 6 meses atrÃ¡s</div>
+            <div class="testi-inf">Adição de Categoria · 6 meses atrás</div>
           </div>
         </div>
       </div>
 
       <div class="testi rv rv-d2">
-        <div class="testi-gbadge" aria-label="AvaliaÃ§Ã£o do Google"><i class="fab fa-google" aria-hidden="true"></i> Google</div>
+        <div class="testi-gbadge" aria-label="Avaliação do Google"><i class="fab fa-google" aria-hidden="true"></i> Google</div>
         <div class="testi-stars" aria-label="5 estrelas">
           <i class="fas fa-star"></i><i class="fas fa-star"></i>
           <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
         </div>
-        <p class="testi-txt"><span class="testi-q" aria-hidden="true">"</span>Professor Davi e instrutor Milton â€” melhores professores que tive na vida! Sempre atenciosos, prestativos e, acima de tudo, muito pacientes e didÃ¡ticos.</p>
+        <p class="testi-txt"><span class="testi-q" aria-hidden="true">"</span>Professor Davi e instrutor Milton — melhores professores que tive na vida! Sempre atenciosos, prestativos e, acima de tudo, muito pacientes e didáticos.</p>
         <div class="testi-author">
           <div class="testi-av" aria-hidden="true">N</div>
           <div>
             <div class="testi-nm">Natasha Oliveira</div>
-            <div class="testi-inf">CNH Categoria A Â· 6 meses atrÃ¡s</div>
+            <div class="testi-inf">CNH Categoria A · 6 meses atrás</div>
           </div>
         </div>
       </div>
 
       <div class="testi rv rv-d3">
-        <div class="testi-gbadge" aria-label="AvaliaÃ§Ã£o do Google"><i class="fab fa-google" aria-hidden="true"></i> Google</div>
+        <div class="testi-gbadge" aria-label="Avaliação do Google"><i class="fab fa-google" aria-hidden="true"></i> Google</div>
         <div class="testi-stars" aria-label="5 estrelas">
           <i class="fas fa-star"></i><i class="fas fa-star"></i>
           <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
         </div>
-        <p class="testi-txt"><span class="testi-q" aria-hidden="true">"</span>Ã“tima escola! Desde a moÃ§a que atende na recepÃ§Ã£o atÃ© o instrutor â€” top nota mil. Recomendo demais para quem estÃ¡ procurando autoescola de qualidade em Sorocaba.</p>
+        <p class="testi-txt"><span class="testi-q" aria-hidden="true">"</span>Ótima escola! Desde a moça que atende na recepção até o instrutor — top nota mil. Recomendo demais para quem está procurando autoescola de qualidade em Sorocaba.</p>
         <div class="testi-author">
           <div class="testi-av" aria-hidden="true">C</div>
           <div>
             <div class="testi-nm">Cliente Satisfeito</div>
-            <div class="testi-inf">CNH Categoria B Â· Google Maps</div>
+            <div class="testi-inf">CNH Categoria B · Google Maps</div>
           </div>
         </div>
       </div>
@@ -1563,21 +1581,21 @@
   </div>
 </section>
 
-<!-- â•â•â• RESOURCES â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══ RESOURCES ════════════════════════════════════════ -->
 <section class="resources" id="recursos" aria-labelledby="res-heading">
   <div class="inner">
     <div class="rv">
-      <span class="tag tag-n">Ãrea do Aluno</span>
-      <h2 class="sec-h" id="res-heading">RECURSOS <em>ÃšTEIS</em></h2>
-      <p class="sec-d">Links e materiais para ajudar vocÃª durante o processo de habilitaÃ§Ã£o.</p>
+      <span class="tag tag-n">Área do Aluno</span>
+      <h2 class="sec-h" id="res-heading">RECURSOS <em>ÚTEIS</em></h2>
+      <p class="sec-d">Links e materiais para ajudar você durante o processo de habilitação.</p>
     </div>
 
     <div class="res-grid">
       <a href="https://play.google.com/store/search?q=carteira+digital+de+transito" target="_blank" rel="noopener" class="res-card rv">
         <div class="res-ico gn" aria-hidden="true"><i class="fab fa-google-play"></i></div>
         <div>
-          <div class="res-nm">Carteira Digital de TrÃ¢nsito</div>
-          <div class="res-ds">CNH e CRLV digitais Â· Google Play</div>
+          <div class="res-nm">Carteira Digital de Trânsito</div>
+          <div class="res-ds">CNH e CRLV digitais · Google Play</div>
         </div>
         <i class="fas fa-arrow-right res-arr" aria-hidden="true"></i>
       </a>
@@ -1586,7 +1604,7 @@
         <div class="res-ico bl" aria-hidden="true"><i class="fab fa-apple"></i></div>
         <div>
           <div class="res-nm">Simulado Detran-SP</div>
-          <div class="res-ds">Teste seus conhecimentos Â· iOS</div>
+          <div class="res-ds">Teste seus conhecimentos · iOS</div>
         </div>
         <i class="fas fa-arrow-right res-arr" aria-hidden="true"></i>
       </a>
@@ -1595,7 +1613,7 @@
         <div class="res-ico or" aria-hidden="true"><i class="fab fa-android"></i></div>
         <div>
           <div class="res-nm">Simulado Detran-SP</div>
-          <div class="res-ds">Teste seus conhecimentos Â· Android</div>
+          <div class="res-ds">Teste seus conhecimentos · Android</div>
         </div>
         <i class="fas fa-arrow-right res-arr" aria-hidden="true"></i>
       </a>
@@ -1612,13 +1630,13 @@
   </div>
 </section>
 
-<!-- â•â•â• LOCATION â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══ LOCATION ═════════════════════════════════════════ -->
 <section class="location" id="localizacao" aria-labelledby="loc-heading">
   <div class="inner">
     <div class="rv">
       <span class="tag tag-y">Onde Estamos</span>
-      <h2 class="sec-h" id="loc-heading">FÃCIL DE <em>ENCONTRAR</em></h2>
-      <p class="sec-d">No bairro Ã‰den, em Sorocaba. Venha nos visitar ou fale pelo WhatsApp.</p>
+      <h2 class="sec-h" id="loc-heading">FÁCIL DE <em>ENCONTRAR</em></h2>
+      <p class="sec-d">No bairro Éden, em Sorocaba. Venha nos visitar ou fale pelo WhatsApp.</p>
     </div>
 
     <div class="loc-grid">
@@ -1627,7 +1645,7 @@
           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3660.0765!2d-47.4893!3d-23.5188!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c5f9e3f5d96a55%3A0x0!2sAv.+Independ%C3%AAncia%2C+4818+-+%C3%89den%2C+Sorocaba+-+SP%2C+18103-000!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
           loading="lazy"
           referrerpolicy="no-referrer-when-downgrade"
-          title="Mapa â€” Auto Escola Modello, Av. IndependÃªncia 4818, Ã‰den, Sorocaba">
+          title="Mapa — Auto Escola Modello, Av. Independência 4818, Éden, Sorocaba">
         </iframe>
       </div>
 
@@ -1635,8 +1653,8 @@
         <div class="c-item rv">
           <div class="c-ico"><i class="fas fa-location-dot" aria-hidden="true"></i></div>
           <div>
-            <div class="c-lbl">EndereÃ§o</div>
-            <div class="c-val">Av. IndependÃªncia, 4818<br>Ã‰den â€” Sorocaba, SP<br>CEP 18103-000</div>
+            <div class="c-lbl">Endereço</div>
+            <div class="c-val">Av. Independência, 4818<br>Éden — Sorocaba, SP<br>CEP 18103-000</div>
           </div>
         </div>
 
@@ -1664,10 +1682,10 @@
           </div>
         </div>
 
-        <div class="hrs-card rv rv-d4" aria-label="HorÃ¡rio de funcionamento">
-          <div class="hrs-t"><i class="fas fa-clock" aria-hidden="true"></i> HorÃ¡rio de Funcionamento</div>
-          <div class="hrs-row"><span class="dy">Segunda a Sexta</span><span class="tm">08:00 â€“ 19:00</span></div>
-          <div class="hrs-row"><span class="dy">SÃ¡bado</span><span class="tm">08:00 â€“ 13:00</span></div>
+        <div class="hrs-card rv rv-d4" aria-label="Horário de funcionamento">
+          <div class="hrs-t"><i class="fas fa-clock" aria-hidden="true"></i> Horário de Funcionamento</div>
+          <div class="hrs-row"><span class="dy">Segunda a Sexta</span><span class="tm">08:00 – 19:00</span></div>
+          <div class="hrs-row"><span class="dy">Sábado</span><span class="tm">08:00 – 13:00</span></div>
           <div class="hrs-row"><span class="dy">Domingo</span><span class="cl">Fechado</span></div>
         </div>
       </div>
@@ -1677,13 +1695,13 @@
 
 <div class="stripe" aria-hidden="true"></div>
 
-<!-- â•â•â• FOOTER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══ FOOTER ═══════════════════════════════════════════ -->
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-top">
 
       <div>
-        <a href="#" class="fb-logo" aria-label="Auto Escola Modello â€” pÃ¡gina inicial">
+        <a href="#" class="fb-logo" aria-label="Auto Escola Modello — página inicial">
           <img src="img/icone-de-volante.png" alt="" aria-hidden="true">
           <div class="fb-logo-txt">
             <span class="fl1">AUTO ESCOLA</span>
@@ -1691,8 +1709,8 @@
           </div>
         </a>
         <p class="fb-desc">
-          CFC credenciado pelo Detran-SP (A.59). Formando condutores responsÃ¡veis
-          em Sorocaba. LGBTQ+ friendly Â· Empreendedoras.
+          CFC credenciado pelo Detran-SP (A.59). Formando condutores responsáveis
+          em Sorocaba. LGBTQ+ friendly · Empreendedoras.
         </p>
         <div class="socials">
           <a href="https://instagram.com/autoescola_modello" target="_blank" rel="noopener" class="soc-a soc-ig" aria-label="Instagram">
@@ -1708,14 +1726,14 @@
       </div>
 
       <div>
-        <div class="ft-col-t">ServiÃ§os</div>
+        <div class="ft-col-t">Serviços</div>
         <ul class="ft-links">
-          <li><a href="#servicos"><i class="fas fa-chevron-right" aria-hidden="true"></i> 1Âª HabilitaÃ§Ã£o</a></li>
-          <li><a href="#servicos"><i class="fas fa-chevron-right" aria-hidden="true"></i> AdiÃ§Ã£o de Categoria</a></li>
-          <li><a href="#servicos"><i class="fas fa-chevron-right" aria-hidden="true"></i> Processo de CassaÃ§Ã£o</a></li>
-          <li><a href="#categorias"><i class="fas fa-chevron-right" aria-hidden="true"></i> Categoria A â€” Moto</a></li>
-          <li><a href="#categorias"><i class="fas fa-chevron-right" aria-hidden="true"></i> Categoria B â€” Carro</a></li>
-          <li><a href="#categorias"><i class="fas fa-chevron-right" aria-hidden="true"></i> Categoria D â€” Ã”nibus</a></li>
+          <li><a href="#servicos"><i class="fas fa-chevron-right" aria-hidden="true"></i> 1ª Habilitação</a></li>
+          <li><a href="#servicos"><i class="fas fa-chevron-right" aria-hidden="true"></i> Adição de Categoria</a></li>
+          <li><a href="#servicos"><i class="fas fa-chevron-right" aria-hidden="true"></i> Processo de Cassação</a></li>
+          <li><a href="#categorias"><i class="fas fa-chevron-right" aria-hidden="true"></i> Categoria A — Moto</a></li>
+          <li><a href="#categorias"><i class="fas fa-chevron-right" aria-hidden="true"></i> Categoria B — Carro</a></li>
+          <li><a href="#categorias"><i class="fas fa-chevron-right" aria-hidden="true"></i> Categoria D — Ônibus</a></li>
         </ul>
       </div>
 
@@ -1725,8 +1743,8 @@
           <li><a href="https://wa.me/5515996534334" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> (15) 99653-4334</a></li>
           <li><a href="tel:+551533589045"><i class="fas fa-phone" aria-hidden="true"></i> (15) 3358-9045</a></li>
           <li><a href="https://instagram.com/autoescola_modello" target="_blank" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i> @autoescola_modello</a></li>
-          <li><a href="#localizacao"><i class="fas fa-location-dot" aria-hidden="true"></i> Av. IndependÃªncia, 4818</a></li>
-          <li><a href="#localizacao"><i class="fas fa-map-pin" aria-hidden="true"></i> Ã‰den â€” Sorocaba, SP</a></li>
+          <li><a href="#localizacao"><i class="fas fa-location-dot" aria-hidden="true"></i> Av. Independência, 4818</a></li>
+          <li><a href="#localizacao"><i class="fas fa-map-pin" aria-hidden="true"></i> Éden — Sorocaba, SP</a></li>
         </ul>
         <div class="detran-pill">
           <i class="fas fa-shield-halved" aria-hidden="true"></i>
@@ -1737,25 +1755,25 @@
     </div>
 
     <div class="footer-btm">
-      <span>Â© 2025 Auto Escola Modello Â· CFC A.59 Â· Sorocaba, SP</span>
-      <span>ðŸ³ï¸â€ðŸŒˆ LGBTQ+ Friendly Â· Empreendedoras</span>
+      <span>© 2025 Auto Escola Modello · CFC A.59 · Sorocaba, SP</span>
+      <span>🏳️‍🌈 LGBTQ+ Friendly · Empreendedoras</span>
     </div>
   </div>
 </footer>
 
-<!-- â•â•â• FLOATING WA BUTTON â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-<a href="https://wa.me/5515996534334?text=OlÃ¡!+Quero+um+orÃ§amento+para+a+CNH."
+<!-- ═══ FLOATING WA BUTTON ═══════════════════════════════ -->
+<a href="https://wa.me/5515996534334?text=Olá!+Quero+um+orçamento+para+a+CNH."
    target="_blank"
    rel="noopener"
    class="wa-float"
-   aria-label="Falar pelo WhatsApp â€” (15) 99653-4334">
+   aria-label="Falar pelo WhatsApp — (15) 99653-4334">
   <i class="fab fa-whatsapp" aria-hidden="true"></i>
   <span class="wa-label">Fale pelo WhatsApp</span>
 </a>
 
-<!-- â•â•â• SCRIPTS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ═══ SCRIPTS ═══════════════════════════════════════════ -->
 <script>
-  // â”€â”€ Mobile menu â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+  // ── Mobile menu ──────────────────────────────────────
   const btn  = document.getElementById('hamburger');
   const menu = document.getElementById('mobMenu');
   btn.addEventListener('click', () => {
@@ -1771,7 +1789,7 @@
     })
   );
 
-  // â”€â”€ Scroll reveal â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+  // ── Scroll reveal ─────────────────────────────────────
   const obs = new IntersectionObserver(entries => {
     entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
@@ -1783,7 +1801,7 @@
     document.querySelectorAll('.hero .rv, .hero-right .rv').forEach(el => el.classList.add('in'));
   }, 80);
 
-  // â”€â”€ Fleet accordion â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+  // ── Fleet accordion ───────────────────────────────────
   document.querySelectorAll('.fac-hd').forEach(hd => {
     hd.addEventListener('click', () => {
       const isOpen = hd.getAttribute('aria-expanded') === 'true';
@@ -1801,7 +1819,7 @@
     });
   });
 
-  // â”€â”€ Smooth scroll â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+  // ── Smooth scroll ─────────────────────────────────────
   document.querySelectorAll('a[href^="#"]').forEach(a => {
     a.addEventListener('click', e => {
       const id = a.getAttribute('href');
@@ -1816,4 +1834,3 @@
 
 </body>
 </html>
-
